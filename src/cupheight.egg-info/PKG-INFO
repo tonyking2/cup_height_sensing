@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: cupheight
+Version: 0.1.0
+Summary: Cup height estimation from VL53L8CH multizone ToF (CNH histograms)
+Requires-Python: >=3.12
+Requires-Dist: numpy
+Requires-Dist: h5py
+Requires-Dist: scipy
+Requires-Dist: pandas
+Requires-Dist: matplotlib
+Requires-Dist: scikit-learn
+Requires-Dist: optuna
+Requires-Dist: torch
+Requires-Dist: tqdm
+Requires-Dist: pyyaml
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Provides-Extra: viewer
+Requires-Dist: PyQt6; extra == "viewer"
+Requires-Dist: pyqtgraph>=0.13; extra == "viewer"

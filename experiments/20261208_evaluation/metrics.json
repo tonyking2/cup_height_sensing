@@ -1,0 +1,1647 @@
+{
+  "sources": {
+    "physics_loro": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_physics_loro/predictions.csv",
+    "baselines_loro": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_baselines_loro/predictions.csv",
+    "ml_loro": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_ml_loro/predictions.csv"
+  },
+  "metrics": [
+    {
+      "estimator": "B0_constant",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.0,
+      "bias_ci95": [
+        0.0,
+        0.0
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 99.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.0,
+      "bias_ci95": [
+        0.0,
+        0.0
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 99.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 0.0,
+      "bias_ci95": [
+        0.0,
+        0.0
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 99.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -21.107142857142858,
+      "bias_ci95": [
+        -25.31168831168831,
+        -16.9025974025974
+      ],
+      "mae": 21.107142857142858,
+      "mae_ci95": [
+        16.9025974025974,
+        25.31168831168831
+      ],
+      "rmse": 21.578119930620918,
+      "median_abs": 22.5,
+      "p95_abs": 28.0,
+      "within_rec_std": 1.4260266550626954,
+      "between_rec_bias_std": 4.222890331182999,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -32.45,
+      "bias_ci95": [
+        -35.02903225806452,
+        -29.870967741935484
+      ],
+      "mae": 32.45,
+      "mae_ci95": [
+        29.870967741935484,
+        35.02903225806452
+      ],
+      "rmse": 33.40090060597652,
+      "median_abs": 35.0,
+      "p95_abs": 43.0,
+      "within_rec_std": 7.382667424176977,
+      "between_rec_bias_std": 2.699649482266094,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": -26.79692556634304,
+      "bias_ci95": [
+        -31.229753236245955,
+        -22.29534127744217
+      ],
+      "mae": 26.79692556634304,
+      "mae_ci95": [
+        22.29534127744217,
+        31.22975323624595
+      ],
+      "rmse": 28.1366220144117,
+      "median_abs": 25.0,
+      "p95_abs": 41.0,
+      "within_rec_std": 4.404347039619836,
+      "between_rec_bias_std": 6.685549625218585,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 17.743894624198596,
+      "bias_ci95": [
+        15.639095157132118,
+        19.695615175175554
+      ],
+      "mae": 17.743894624198596,
+      "mae_ci95": [
+        15.639095157132118,
+        19.695615175175554
+      ],
+      "rmse": 17.939055909415963,
+      "median_abs": 18.21739823466571,
+      "p95_abs": 21.339952404550292,
+      "within_rec_std": 1.4175916039497922,
+      "between_rec_bias_std": 2.2198724970419623,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 6.162991482117987,
+      "bias_ci95": [
+        3.760788823112011,
+        8.565194141123962
+      ],
+      "mae": 8.360756973001697,
+      "mae_ci95": [
+        6.342713351577394,
+        10.378800594426
+      ],
+      "rmse": 10.114463657999817,
+      "median_abs": 7.564065915774407,
+      "p95_abs": 19.444397737202998,
+      "within_rec_std": 7.597545289437971,
+      "between_rec_bias_std": 2.4782365715070664,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 11.93470372768567,
+      "bias_ci95": [
+        7.379460529880304,
+        15.995485274266512
+      ],
+      "mae": 13.037142727967142,
+      "mae_ci95": [
+        9.393154183805283,
+        16.409943669560818
+      ],
+      "rmse": 14.549943680831873,
+      "median_abs": 14.828900428448442,
+      "p95_abs": 20.88766603586757,
+      "within_rec_std": 4.507568446693881,
+      "between_rec_bias_std": 6.251495346349076,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.15813023931155698,
+      "bias_ci95": [
+        -7.07946050525156,
+        7.395720983874673
+      ],
+      "mae": 7.237590744563116,
+      "mae_ci95": [
+        3.9503854130617486,
+        10.366665836752928
+      ],
+      "rmse": 7.934216778626945,
+      "median_abs": 7.569854191645959,
+      "p95_abs": 12.149541435824027,
+      "within_rec_std": 0.9004571888747245,
+      "between_rec_bias_std": 7.880655463550169,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -9.764326708712648,
+      "bias_ci95": [
+        -22.08824684456934,
+        -1.2268163335200044
+      ],
+      "mae": 16.87148043289462,
+      "mae_ci95": [
+        11.371273798280718,
+        26.222224793312062
+      ],
+      "rmse": 23.448551065236344,
+      "median_abs": 11.091467896837521,
+      "p95_abs": 56.58262089207838,
+      "within_rec_std": 17.770904622791278,
+      "between_rec_bias_std": 10.831041212548374,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": -4.819153990279872,
+      "bias_ci95": [
+        -12.684763097960921,
+        1.6550949457261332
+      ],
+      "mae": 12.070124406994777,
+      "mae_ci95": [
+        7.7098245256688545,
+        18.049508990958053
+      ],
+      "rmse": 17.526580032669255,
+      "median_abs": 8.25810102551808,
+      "p95_abs": 42.45516524869433,
+      "within_rec_std": 9.335680905833001,
+      "between_rec_bias_std": 10.697795920193888,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -0.5339422272727271,
+      "bias_ci95": [
+        -1.284449850649351,
+        0.039174805194805914
+      ],
+      "mae": 0.7603788831168831,
+      "mae_ci95": [
+        0.40891466233766216,
+        1.3414091753246755
+      ],
+      "rmse": 0.9984382548480859,
+      "median_abs": 0.5757650000000041,
+      "p95_abs": 2.178487999999997,
+      "within_rec_std": 0.48574612969268605,
+      "between_rec_bias_std": 0.6861657408924279,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -1.010289012903226,
+      "bias_ci95": [
+        -1.4713016129032264,
+        -0.5492764129032257
+      ],
+      "mae": 1.5618759096774193,
+      "mae_ci95": [
+        1.315867380645161,
+        1.8078844387096777
+      ],
+      "rmse": 2.0672066362346433,
+      "median_abs": 1.2623299999999986,
+      "p95_abs": 3.911416200000006,
+      "within_rec_std": 1.7162468265947006,
+      "between_rec_bias_std": 0.46157648907759036,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": -0.7728864077669902,
+      "bias_ci95": [
+        -1.1957891215923038,
+        -0.35230785169902873
+      ],
+      "mae": 1.1624243171521034,
+      "mae_ci95": [
+        0.7749629063810636,
+        1.5376770649407296
+      ],
+      "rmse": 1.6249347171600932,
+      "median_abs": 0.843634999999999,
+      "p95_abs": 3.152882000000001,
+      "within_rec_std": 1.1009964781436934,
+      "between_rec_bias_std": 0.6313746475412518,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 1.3470878993506494,
+      "bias_ci95": [
+        -0.011751837662337035,
+        2.4129703701298704
+      ],
+      "mae": 1.7232746720779217,
+      "mae_ci95": [
+        1.0335789740259733,
+        2.4129703701298704
+      ],
+      "rmse": 1.8756342988021886,
+      "median_abs": 1.783229999999996,
+      "p95_abs": 2.6772250000000013,
+      "within_rec_std": 0.10934364700359954,
+      "between_rec_bias_std": 1.3003167643453284,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.9820768225806451,
+      "bias_ci95": [
+        -0.06930336129032282,
+        2.033457006451613
+      ],
+      "mae": 2.0988571193548387,
+      "mae_ci95": [
+        1.8762459902597397,
+        2.2555610384615385
+      ],
+      "rmse": 2.557858838948305,
+      "median_abs": 1.9314100000000067,
+      "p95_abs": 4.499489000000001,
+      "within_rec_std": 2.003990951848897,
+      "between_rec_bias_std": 1.0557530269016275,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 1.1639917281553396,
+      "bias_ci95": [
+        0.34112271941523536,
+        1.9161050309462075
+      ],
+      "mae": 1.911673634304207,
+      "mae_ci95": [
+        1.4813848893203883,
+        2.266583951537674
+      ],
+      "rmse": 2.2439289577356596,
+      "median_abs": 1.9314100000000067,
+      "p95_abs": 3.8588054999999994,
+      "within_rec_std": 1.0566672994262483,
+      "between_rec_bias_std": 1.1982963472933605,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 5.354437847402597,
+      "bias_ci95": [
+        5.187430863636364,
+        5.561794227272727
+      ],
+      "mae": 5.354437847402597,
+      "mae_ci95": [
+        5.187430863636364,
+        5.561794227272727
+      ],
+      "rmse": 5.359926549243184,
+      "median_abs": 5.322490000000002,
+      "p95_abs": 5.783949499999999,
+      "within_rec_std": 0.12848392249155147,
+      "between_rec_bias_std": 0.20187400513804193,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 5.784845532258066,
+      "bias_ci95": [
+        4.918112675241159,
+        6.485685187096775
+      ],
+      "mae": 5.841249751612904,
+      "mae_ci95": [
+        5.022148700964631,
+        6.485685187096775
+      ],
+      "rmse": 6.116537224434025,
+      "median_abs": 6.131,
+      "p95_abs": 8.308749500000003,
+      "within_rec_std": 1.6917623872381768,
+      "between_rec_bias_std": 0.8364213303811756,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 5.570338142394823,
+      "bias_ci95": [
+        5.135500984627832,
+        6.027285970064725
+      ],
+      "mae": 5.5986315210356,
+      "mae_ci95": [
+        5.186014748971485,
+        6.041523525889968
+      ],
+      "rmse": 5.751910171873402,
+      "median_abs": 5.460672499999994,
+      "p95_abs": 7.654063250000004,
+      "within_rec_std": 0.9101231548648642,
+      "between_rec_bias_std": 0.6455634866280088,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.864516129032258,
+      "bias": 0.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.4401294498381877,
+      "bias": 0.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.09740259740259738,
+      "bias": -20.81294964028777,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 20.81294964028777,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 21.21828992492396,
+      "median_abs": 18.25,
+      "p95_abs": 25.5,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.964516129032258,
+      "bias": -35.31818181818182,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 35.31818181818182,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 35.54670423285655,
+      "median_abs": 37.0,
+      "p95_abs": 38.25,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.5323624595469256,
+      "bias": -21.365051903114185,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 21.365051903114185,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 21.93567585994391,
+      "median_abs": 24.0,
+      "p95_abs": 26.299999999999983,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.025974025974025983,
+      "bias": 17.737575804662697,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 17.737575804662697,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 17.885047096879017,
+      "median_abs": 18.431302465946125,
+      "p95_abs": 20.458802690174252,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.9806451612903225,
+      "bias": 10.852813024090095,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 10.852813024090095,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 12.735803500407927,
+      "median_abs": 10.736255970934302,
+      "p95_abs": 19.121466687329846,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.5048543689320388,
+      "bias": 17.602580456024018,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 17.602580456024018,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 17.79840606086544,
+      "median_abs": 18.42051727412867,
+      "p95_abs": 20.44215818207693,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.1881106903574626,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 7.2590632528528065,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 7.899305716851758,
+      "median_abs": 7.548123140833113,
+      "p95_abs": 11.675494019230179,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.9290322580645162,
+      "bias": -9.2540654856595,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 23.260057470677545,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 30.862053183776432,
+      "median_abs": 12.479344580746329,
+      "p95_abs": 60.75147304943359,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.4724919093851133,
+      "bias": -0.44909138287067557,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 8.33888494853423,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 11.066387032058598,
+      "median_abs": 7.6040144782158805,
+      "p95_abs": 11.891506952466244,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -0.5434718305921051,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.6806039555921061,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.9114878413178339,
+      "median_abs": 0.4698750000000018,
+      "p95_abs": 1.879121250000008,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.8838709677419355,
+      "bias": -1.4830221250000004,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.843573791666667,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.1188675426081343,
+      "median_abs": 1.5945137500000044,
+      "p95_abs": 3.919232250000004,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.44983818770226536,
+      "bias": -0.6429536264705882,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.803741938235295,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.1037261138216294,
+      "median_abs": 0.5069550000000049,
+      "p95_abs": 1.9500815250000028,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.346936087171052,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.7224286529605264,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.8731175906862418,
+      "median_abs": 1.7605662499999966,
+      "p95_abs": 2.6346267999999924,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.9516129032258065,
+      "bias": 1.709452566666667,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.7668014999999997,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.169231596298057,
+      "median_abs": 1.3055975000000046,
+      "p95_abs": 3.3725070000000072,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.4838187702265372,
+      "bias": 1.3639823166144198,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.7245151504702196,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.8880822537101507,
+      "median_abs": 1.4162125000000003,
+      "p95_abs": 2.6364480000000015,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 5.347908664473684,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 5.347908664473684,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 5.352410079003826,
+      "median_abs": 5.337420000000009,
+      "p95_abs": 5.730754949999999,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.9516129032258065,
+      "bias": 6.736779433333335,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 6.736779433333335,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 6.749870373008369,
+      "median_abs": 6.818420000000003,
+      "p95_abs": 7.126865749999996,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.4838187702265372,
+      "bias": 5.413216067398119,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 5.413216067398119,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 5.42619113414636,
+      "median_abs": 5.348459999999989,
+      "p95_abs": 5.760120000000001,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.0,
+      "bias_ci95": [
+        0.0,
+        0.0
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 99.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.0,
+      "bias_ci95": [
+        0.0,
+        0.0
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 99.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B0_constant",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 0.0,
+      "bias_ci95": [
+        0.0,
+        0.0
+      ],
+      "mae": 0.0,
+      "mae_ci95": [
+        0.0,
+        0.0
+      ],
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 99.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -21.117024316177382,
+      "bias_ci95": [
+        -25.318957607400026,
+        -16.915091024954734
+      ],
+      "mae": 21.117024316177382,
+      "mae_ci95": [
+        16.915091024954734,
+        25.318957607400026
+      ],
+      "rmse": 21.5422098373101,
+      "median_abs": 21.532722265558675,
+      "p95_abs": 26.281469859620806,
+      "within_rec_std": 0.5371247547006219,
+      "between_rec_bias_std": 4.220849653084572,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -32.2729368983913,
+      "bias_ci95": [
+        -36.27162644580377,
+        -28.27424735097883
+      ],
+      "mae": 32.2729368983913,
+      "mae_ci95": [
+        28.27424735097883,
+        36.27162644580377
+      ],
+      "rmse": 32.930903221318694,
+      "median_abs": 33.86861095015162,
+      "p95_abs": 39.86742727805431,
+      "within_rec_std": 4.810003159494912,
+      "between_rec_bias_std": 4.154353949016146,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": -26.713032245766883,
+      "bias_ci95": [
+        -31.472864377053572,
+        -22.0054566729496
+      ],
+      "mae": 26.713032245766883,
+      "mae_ci95": [
+        22.005456672949595,
+        31.472864377053572
+      ],
+      "rmse": 27.843481158860587,
+      "median_abs": 25.38817743170089,
+      "p95_abs": 38.98439463466911,
+      "within_rec_std": 2.673563957097767,
+      "between_rec_bias_std": 6.972326692512437,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 17.742278842799163,
+      "bias_ci95": [
+        15.64479289084984,
+        19.673400349756946
+      ],
+      "mae": 17.742278842799163,
+      "mae_ci95": [
+        15.64479289084984,
+        19.673400349756946
+      ],
+      "rmse": 17.887971347040626,
+      "median_abs": 18.35218293072468,
+      "p95_abs": 20.385940063758483,
+      "within_rec_std": 0.5670792715410076,
+      "between_rec_bias_std": 2.2049120114224867,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 6.797139700282975,
+      "bias_ci95": [
+        2.8786361579715853,
+        10.715643242594362
+      ],
+      "mae": 7.572536889477152,
+      "mae_ci95": [
+        4.4294305363599396,
+        10.715643242594362
+      ],
+      "rmse": 8.902389193469743,
+      "median_abs": 7.067831010785795,
+      "p95_abs": 16.086800063100164,
+      "within_rec_std": 4.078712979745134,
+      "between_rec_bias_std": 4.025889834735476,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 12.25199869040431,
+      "bias_ci95": [
+        7.7581724260897955,
+        16.385575569247848
+      ],
+      "mae": 12.640951973009805,
+      "mae_ci95": [
+        8.533613625580507,
+        16.441312751460536
+      ],
+      "rmse": 14.114761785651,
+      "median_abs": 14.207106292378981,
+      "p95_abs": 20.137566847463404,
+      "within_rec_std": 2.322896125643071,
+      "between_rec_bias_std": 6.365182893441198,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.1516365675585586,
+      "bias_ci95": [
+        -7.081475497794068,
+        7.384748632911187
+      ],
+      "mae": 7.2331120653526275,
+      "mae_ci95": [
+        3.967847254883569,
+        10.346740308263126
+      ],
+      "rmse": 7.876407604897251,
+      "median_abs": 7.42388159680749,
+      "p95_abs": 11.729424536597985,
+      "within_rec_std": 0.3025469472651555,
+      "between_rec_bias_std": 7.869099403639608,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -11.906603750061992,
+      "bias_ci95": [
+        -36.517194084583124,
+        6.48059707479041
+      ],
+      "mae": 18.456857518442824,
+      "mae_ci95": [
+        6.6199104619712585,
+        39.64980040337902
+      ],
+      "rmse": 26.51579008720446,
+      "median_abs": 9.93853591892919,
+      "p95_abs": 51.79632453254183,
+      "within_rec_std": 4.091478796217033,
+      "between_rec_bias_std": 23.35943187416049,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": -5.896995306976021,
+      "bias_ci95": [
+        -20.35977137645384,
+        3.911853178349374
+      ],
+      "mae": 12.863146192307257,
+      "mae_ci95": [
+        6.237757541246575,
+        24.053072517690037
+      ],
+      "rmse": 19.58570287223631,
+      "median_abs": 7.714424333216016,
+      "p95_abs": 51.79632453254183,
+      "within_rec_std": 2.1970128717410944,
+      "between_rec_bias_std": 18.453947556043243,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -0.5518980379193782,
+      "bias_ci95": [
+        -1.2890640965106208,
+        0.004944333053806815
+      ],
+      "mae": 0.6602622080571879,
+      "mae_ci95": [
+        0.25030615122165867,
+        1.2923894304578025
+      ],
+      "rmse": 0.8917128745027348,
+      "median_abs": 0.4174110637350239,
+      "p95_abs": 1.7816163990580178,
+      "within_rec_std": 0.19134164959166514,
+      "between_rec_bias_std": 0.6720085839597715,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": -1.0713285713096026,
+      "bias_ci95": [
+        -1.5986671157403087,
+        -0.5439900268788962
+      ],
+      "mae": 1.2812094522492166,
+      "mae_ci95": [
+        0.9191517080522275,
+        1.6432671964462058
+      ],
+      "rmse": 1.6473686522038373,
+      "median_abs": 1.0539620165405736,
+      "p95_abs": 3.4063049142056436,
+      "within_rec_std": 1.1186663393645742,
+      "between_rec_bias_std": 0.5282552482505418,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": -0.8124538070957043,
+      "bias_ci95": [
+        -1.2552711065960118,
+        -0.3752275514251437
+      ],
+      "mae": 0.9717405991567493,
+      "mae_ci95": [
+        0.5987582326832598,
+        1.3654947355747613
+      ],
+      "rmse": 1.3257421732948125,
+      "median_abs": 0.6443808248562846,
+      "p95_abs": 2.68714124864337,
+      "within_rec_std": 0.6550039944781196,
+      "between_rec_bias_std": 0.6578866892066373,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 1.3451267578572355,
+      "bias_ci95": [
+        -0.011904530215058837,
+        2.410792263783379
+      ],
+      "mae": 1.7208452300346917,
+      "mae_ci95": [
+        1.030898196286004,
+        2.410792263783379
+      ],
+      "rmse": 1.8707332869634818,
+      "median_abs": 1.7308075544296742,
+      "p95_abs": 2.634788063216978,
+      "within_rec_std": 0.0473720901903795,
+      "between_rec_bias_std": 1.2991715935745523,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 0.962915533334313,
+      "bias_ci95": [
+        -0.11826565642781915,
+        2.044096723096445
+      ],
+      "mae": 1.8906654892811674,
+      "mae_ci95": [
+        1.4800043292199079,
+        2.1550819197314275
+      ],
+      "rmse": 2.2645060148565532,
+      "median_abs": 1.7741906114468549,
+      "p95_abs": 3.839669913740221,
+      "within_rec_std": 1.6017079348522623,
+      "between_rec_bias_std": 1.0842510145165198,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 1.153402680831174,
+      "bias_ci95": [
+        0.3119033733400381,
+        1.9135745896489424
+      ],
+      "mae": 1.806030149721435,
+      "mae_ci95": [
+        1.3799099050007697,
+        2.19220828250112
+      ],
+      "rmse": 2.077606825827184,
+      "median_abs": 1.7741906114468549,
+      "p95_abs": 3.382628451803226,
+      "within_rec_std": 0.8245400125213209,
+      "between_rec_bias_std": 1.2116709022397434,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "static",
+      "n_frames": 308,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 5.353703259812379,
+      "bias_ci95": [
+        5.187317981165622,
+        5.560455338789846
+      ],
+      "mae": 5.353703259812379,
+      "mae_ci95": [
+        5.187317981165622,
+        5.560455338789846
+      ],
+      "rmse": 5.357872433242349,
+      "median_abs": 5.33884409472266,
+      "p95_abs": 5.722772631524728,
+      "within_rec_std": 0.05917349575092189,
+      "between_rec_bias_std": 0.2009110137648453,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "motion",
+      "n_frames": 310,
+      "n_recordings": 4,
+      "abstain_rate": 0.0,
+      "bias": 5.736156298043513,
+      "bias_ci95": [
+        4.9095695627927425,
+        6.482645275125408
+      ],
+      "mae": 5.741663322239045,
+      "mae_ci95": [
+        4.9260375129594465,
+        6.482645275125408
+      ],
+      "rmse": 5.963904767806813,
+      "median_abs": 6.139067887619504,
+      "p95_abs": 7.452911825590861,
+      "within_rec_std": 1.2609790863806134,
+      "between_rec_bias_std": 0.8469509216296759,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "all_cup",
+      "n_frames": 618,
+      "n_recordings": 8,
+      "abstain_rate": 0.0,
+      "bias": 5.545548634976864,
+      "bias_ci95": [
+        5.112050711572936,
+        5.9985585107529875
+      ],
+      "mae": 5.548311058117018,
+      "mae_ci95": [
+        5.117575557853242,
+        6.00037838868888
+      ],
+      "rmse": 5.669971875981461,
+      "median_abs": 5.452824495890667,
+      "p95_abs": 7.12628612511548,
+      "within_rec_std": 0.6600762910657676,
+      "between_rec_bias_std": 0.6446742169800221,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "kalman"
+    }
+  ]
+}

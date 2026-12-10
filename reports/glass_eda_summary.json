@@ -1,0 +1,112 @@
+{
+  "per_recording": {
+    "glass_static_00": {
+      "excess_total": 11154.266233766233,
+      "n_early_zones_median": 2.0,
+      "fsb_H_median": 99.33048604555347,
+      "glint_zones": [
+        [
+          5,
+          2,
+          60.1
+        ],
+        [
+          5,
+          3,
+          99.3
+        ]
+      ]
+    },
+    "glass_static_01": {
+      "excess_total": 16831.454545454548,
+      "n_early_zones_median": 3.0,
+      "fsb_H_median": 105.39229938776344,
+      "glint_zones": [
+        [
+          0,
+          5,
+          71.0
+        ],
+        [
+          0,
+          6,
+          74.8
+        ],
+        [
+          5,
+          2,
+          105.4
+        ],
+        [
+          5,
+          3,
+          48.4
+        ]
+      ]
+    },
+    "glass_static_02": {
+      "excess_total": 15063.720779220777,
+      "n_early_zones_median": 2.0,
+      "fsb_H_median": 106.02559118443276,
+      "glint_zones": [
+        [
+          0,
+          1,
+          83.5
+        ],
+        [
+          5,
+          4,
+          106.0
+        ],
+        [
+          6,
+          2,
+          35.1
+        ]
+      ]
+    },
+    "glass_static_03": {
+      "excess_total": 14678.512987012986,
+      "n_early_zones_median": 1.0,
+      "fsb_H_median": 103.92248556232673,
+      "glint_zones": [
+        [
+          5,
+          3,
+          103.9
+        ],
+        [
+          5,
+          4,
+          38.8
+        ],
+        [
+          5,
+          5,
+          26.4
+        ]
+      ]
+    }
+  },
+  "excess_signal_total": {
+    "base_black_00": 182.38311688311688,
+    "base_black_01": 182.44155844155844,
+    "paper_static_00": 140564.7077922078,
+    "paper_static_01": 144436.35714285713,
+    "paper_static_03": 150810.34415584416,
+    "paper_static_04": 148522.1103896104,
+    "paper_motion_00": 153377.52564102566,
+    "paper_motion_01": 130618.65584415584,
+    "paper_motion_02": 158637.5779220779,
+    "paper_motion_03": 154952.58974358975,
+    "glass_static_00": 11154.266233766233,
+    "glass_static_01": 16831.454545454544,
+    "glass_static_02": 15063.72077922078,
+    "glass_static_03": 14678.512987012988,
+    "glass_motion_00": 29207.16233766234,
+    "glass_motion_01": 29094.14285714286,
+    "glass_motion_02": 28703.74025974026,
+    "glass_motion_3": 31096.896103896102
+  }
+}

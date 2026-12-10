@@ -1,0 +1,10 @@
+Glass
+Height: 103 mm
+Opening (OD): 82 mm
+Opening (ID): 78 mm
+
+Paper
+Height: 99 mm
+Opening (OD): 90 mm
+Opening (ID): 87 mm
+

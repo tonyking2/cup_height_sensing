@@ -1,0 +1,124 @@
+{
+  "calibration": {
+    "irf": {
+      "width": 7.10654530595756,
+      "w_narrow": 0.3848113352679839,
+      "sigma_narrow": 0.23756027941377933,
+      "sigma_tail": 0.5091973754925272,
+      "tau_tail": 1.074464950430809
+    },
+    "k0_bins": 0.3791415727455041,
+    "mm_per_bin": 37.5348,
+    "tray_depth_mm": 252.5,
+    "tilt_gx": 0.009495875782029758,
+    "tilt_gy": -0.06968487070245268,
+    "noise": {
+      "a": 0.08646931744222798,
+      "b": 0.0003537493590979159,
+      "c": 0.0030459890899036768
+    },
+    "irf_rms_resid_rel": 0.006743352259341575,
+    "onset_rms_resid_radial_bins": 0.06933732532226251,
+    "onset_rms_resid_perpendicular_bins": 0.22937149808705878,
+    "rim_onset_bins_at_151mm": 4.402074957231368,
+    "tray_onset_bins": 7.10623216600829
+  },
+  "cup_tracks": {
+    "paper_static_00": {
+      "x_mm_range": [
+        -24.808176489489888,
+        -24.430098000745538
+      ],
+      "y_mm_range": [
+        -30.400288847378082,
+        -29.8625112351428
+      ]
+    },
+    "paper_static_01": {
+      "x_mm_range": [
+        -10.234935711544267,
+        -9.990651660251158
+      ],
+      "y_mm_range": [
+        -26.802963469796136,
+        -26.44168944013202
+      ]
+    },
+    "paper_static_03": {
+      "x_mm_range": [
+        -20.787038793980926,
+        -20.42531880960694
+      ],
+      "y_mm_range": [
+        -13.464830322888554,
+        -13.104258776248944
+      ]
+    },
+    "paper_static_04": {
+      "x_mm_range": [
+        -6.622431484342052,
+        -6.138083166426087
+      ],
+      "y_mm_range": [
+        -20.425865365297227,
+        -19.93063408558089
+      ]
+    },
+    "paper_motion_00": {
+      "x_mm_range": [
+        -37.34977270010009,
+        37.52060468946639
+      ],
+      "y_mm_range": [
+        -23.509884429572562,
+        5.564759406199248
+      ]
+    },
+    "paper_motion_01": {
+      "x_mm_range": [
+        -64.18722582531366,
+        40.45498114538292
+      ],
+      "y_mm_range": [
+        -24.01144140070092,
+        1.4156156653200018
+      ]
+    },
+    "paper_motion_02": {
+      "x_mm_range": [
+        -46.98502898523401,
+        28.29945497860473
+      ],
+      "y_mm_range": [
+        -21.72582991896558,
+        7.374786679441406
+      ]
+    },
+    "paper_motion_03": {
+      "x_mm_range": [
+        -52.75378359461614,
+        22.053717729451435
+      ],
+      "y_mm_range": [
+        -25.442341849260178,
+        -3.6587672915492413
+      ]
+    }
+  },
+  "provenance": {
+    "cupheight_version": "0.1.0",
+    "created": "2026-12-08T13:46:57",
+    "inputs": {
+      "base_black_00.h5": "2d876c2c9071194de6dfc77526339ddc128f46a9c58b4c0e43f9daa5d1967cfc",
+      "base_black_01.h5": "1e4423d0332fe4ab85a566b11e36a414b2b192dab846e5d7e761b2005ab19a7d",
+      "paper_static_00.h5": "01d8bab5d5b99b012dd776a796866538610101369593ac6c5dfb4354485c8e69",
+      "paper_static_01.h5": "dfa7001b7be3c978871b0f10098cf2345a6450d63f4686c467dfebb798d68c87",
+      "paper_static_03.h5": "9a37e882703fa65471e84ea55be3cad75e8f7e116bff03dbaf18cc5909358c2a",
+      "paper_static_04.h5": "927aca620cf33a08c538dd30fdb2a8ea38274f35269ef5b65b4fdfaad4fa334d",
+      "paper_motion_00.h5": "3785c158e747de36fe4ad878900183e62025e9c1ccc56fcaaaf5bc70dfcc022d",
+      "paper_motion_01.h5": "87c89481df6bb0ec00efb064b8c0dfb5b0e76ab696c885b9ce8279d5acc4705d",
+      "paper_motion_02.h5": "4b665a2f2e8da226d65708e5cd77becce0a8ba3a82b86ab5b178e095f6c75ee6",
+      "paper_motion_03.h5": "a5037d80ba0b6429888984e5c124c847a1f9e8bcc77c9dcb7fdff69a9a6df28c"
+    }
+  }
+}

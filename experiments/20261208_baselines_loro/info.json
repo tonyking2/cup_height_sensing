@@ -1,0 +1,154 @@
+{
+  "folds": [
+    {
+      "held_out": "base_black_00",
+      "empty_refs": [
+        "base_black_01"
+      ],
+      "b3_scale": 0.0154909452415708,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "base_black_01",
+      "empty_refs": [
+        "base_black_00"
+      ],
+      "b3_scale": 0.015492263093491844,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "paper_static_00",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.015042727152328404,
+      "b3_train": [
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "paper_static_01",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.01538662141051771,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "paper_static_03",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.015767118990704623,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "paper_static_04",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.015794775422292007,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03"
+      ]
+    },
+    {
+      "held_out": "paper_motion_00",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.015491624647211223,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "paper_motion_01",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.015491624647211223,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "paper_motion_02",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.015491624647211223,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    },
+    {
+      "held_out": "paper_motion_03",
+      "empty_refs": [
+        "base_black_00",
+        "base_black_01"
+      ],
+      "b3_scale": 0.015491624647211223,
+      "b3_train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ]
+    }
+  ],
+  "provenance": {
+    "cupheight_version": "0.1.0",
+    "created": "2026-12-08T14:10:24",
+    "inputs": {
+      "base_black_00.h5": "2d876c2c9071194de6dfc77526339ddc128f46a9c58b4c0e43f9daa5d1967cfc",
+      "base_black_01.h5": "1e4423d0332fe4ab85a566b11e36a414b2b192dab846e5d7e761b2005ab19a7d",
+      "paper_static_00.h5": "01d8bab5d5b99b012dd776a796866538610101369593ac6c5dfb4354485c8e69",
+      "paper_static_01.h5": "dfa7001b7be3c978871b0f10098cf2345a6450d63f4686c467dfebb798d68c87",
+      "paper_static_03.h5": "9a37e882703fa65471e84ea55be3cad75e8f7e116bff03dbaf18cc5909358c2a",
+      "paper_static_04.h5": "927aca620cf33a08c538dd30fdb2a8ea38274f35269ef5b65b4fdfaad4fa334d",
+      "paper_motion_00.h5": "3785c158e747de36fe4ad878900183e62025e9c1ccc56fcaaaf5bc70dfcc022d",
+      "paper_motion_01.h5": "87c89481df6bb0ec00efb064b8c0dfb5b0e76ab696c885b9ce8279d5acc4705d",
+      "paper_motion_02.h5": "4b665a2f2e8da226d65708e5cd77becce0a8ba3a82b86ab5b178e095f6c75ee6",
+      "paper_motion_03.h5": "a5037d80ba0b6429888984e5c124c847a1f9e8bcc77c9dcb7fdff69a9a6df28c"
+    }
+  }
+}

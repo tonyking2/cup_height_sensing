@@ -1,0 +1,17 @@
+numpy
+h5py
+scipy
+pandas
+matplotlib
+scikit-learn
+optuna
+torch
+tqdm
+pyyaml
+
+[dev]
+pytest
+
+[viewer]
+PyQt6
+pyqtgraph>=0.13

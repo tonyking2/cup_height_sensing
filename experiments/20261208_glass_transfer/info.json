@@ -1,0 +1,88 @@
+{
+  "physics_calibrations": {
+    "selfcal": {
+      "mode": "selfcal",
+      "train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ],
+      "nll": 65824.609375,
+      "start": 70.0,
+      "nuisance": {
+        "rho_out": 79.95796966552734,
+        "rho_wall": 0.19999998807907104,
+        "rho_floor": 157.74583435058594,
+        "rho_cav": 84.486572265625,
+        "mp_tau": 2.2200796604156494,
+        "mp_delay0": 0.0006702280370518565,
+        "taper": 0.0690341368317604,
+        "floor_recess": 12.857857704162598,
+        "eta": 0.1341121941804886,
+        "sigma_halo": 7.999517917633057,
+        "model_err": 0.10000000149011612
+      },
+      "calib_H_mean": 104.14865112304688,
+      "all_starts": [
+        {
+          "start": 70.0,
+          "nll": 65824.609375,
+          "H_mean": 104.14865112304688
+        },
+        {
+          "start": 130.0,
+          "nll": 66056.234375,
+          "H_mean": 105.044189453125
+        }
+      ]
+    },
+    "anchored": {
+      "mode": "anchored",
+      "train": [
+        "paper_static_00",
+        "paper_static_01",
+        "paper_static_03",
+        "paper_static_04"
+      ],
+      "nll": 67371.6875,
+      "start": null,
+      "nuisance": {
+        "rho_out": 143.26730346679688,
+        "rho_wall": 0.19999998807907104,
+        "rho_floor": 153.0625,
+        "rho_cav": 88.74817657470703,
+        "mp_tau": 2.362677574157715,
+        "mp_delay0": 8.122411600197665e-06,
+        "taper": 0.06087392568588257,
+        "floor_recess": 12.657320022583008,
+        "eta": 0.13356049358844757,
+        "sigma_halo": 7.999596118927002,
+        "model_err": 0.10000000149011612
+      },
+      "calib_H_mean": 99.0,
+      "all_starts": [
+        {
+          "start": null,
+          "nll": 67371.6875,
+          "H_mean": 99.0
+        }
+      ]
+    }
+  },
+  "b3_scale": 0.015491624647211223,
+  "provenance": {
+    "cupheight_version": "0.1.0",
+    "created": "2026-12-08T15:14:59",
+    "inputs": {
+      "glass_static_00.h5": "1b83f9ad1ab04ca9888fc009e88ea14828dbe16b8c514ec7c36bbebb6d231aff",
+      "glass_static_01.h5": "ff5af16fa974751fc7911ef735eb81d1ba0fc592dad24697f6800afedcc01610",
+      "glass_static_02.h5": "9497ee10f2373226a9d844508a07695c29cd939fb271fda7caffc956c5562288",
+      "glass_static_03.h5": "24b1e766a653cb2c536b424141a709d071001c8c01d43035ae24f149b476dbf3",
+      "glass_motion_00.h5": "0992e2f221645aa46979814668e752bca7a1f67beb6bf9589ca140bd8b230f19",
+      "glass_motion_01.h5": "ef2b6ea04dd5bfc877295fc6e6be0a858f416d8bc917cf22a4f57c27e23ca56a",
+      "glass_motion_02.h5": "d303ec2ccab42178e32e2a3de30b8026c311b539c014553bca02881c608f94a8",
+      "glass_motion_3.h5": "fd022e8bcb84afe1f0184510a11c4f4756e0dab457599e9820f5b578a68eec6e"
+    }
+  }
+}

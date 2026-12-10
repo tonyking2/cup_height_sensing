@@ -1,0 +1,2 @@
+[console_scripts]
+cupheight-viewer = cupheight.viewer.app:main

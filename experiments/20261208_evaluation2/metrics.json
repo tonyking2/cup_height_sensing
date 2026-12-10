@@ -1,0 +1,6474 @@
+{
+  "sources": {
+    "fsb_loro": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_fsb_loro/predictions.csv",
+    "ml_v2": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_ml_v2/predictions.csv",
+    "glass_transfer": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_glass_transfer/predictions.csv",
+    "baselines_loro": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_baselines_loro/predictions.csv",
+    "physics_loro": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_physics_loro/predictions.csv",
+    "ml_loro": "/mnt/d/Projects/tof/AI_analysis/cup_height_sensing/experiments/20261208_ml_loro/predictions.csv"
+  },
+  "metrics": [
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -2.0,
+      "bias_ci95": [
+        -2.0,
+        -2.0
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        2.0,
+        2.0
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 101.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -2.0,
+      "bias_ci95": [
+        -2.0,
+        -2.0
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        2.0,
+        2.0
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 101.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -2.0,
+      "bias_ci95": [
+        -2.0,
+        -2.0
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        2.0,
+        2.0
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 101.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 2.0,
+      "bias_ci95": [
+        2.0,
+        2.0
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        2.0,
+        2.0
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 101.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 2.0,
+      "bias_ci95": [
+        2.0,
+        2.0
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        2.0,
+        2.0
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 101.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": 2.0,
+      "bias_ci95": [
+        2.0,
+        2.0
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        2.0,
+        2.0
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 0.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 101.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.0,
+      "bias": 0.0032414910858995136,
+      "bias_ci95": [
+        -0.9975669099756691,
+        1.0016207455429498
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        2.0,
+        2.0
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": 0.0,
+      "between_rec_bias_std": 2.0,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 1.0,
+      "empty_H_p95": 101.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.08766233766233766,
+      "bias": -50.33985765124555,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 50.36120996441281,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 52.33837177580469,
+      "median_abs": 49.0,
+      "p95_abs": 77.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5438311688311688,
+      "bias": -50.33985765124555,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 50.36120996441281,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 52.33837177580469,
+      "median_abs": 49.0,
+      "p95_abs": 77.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -21.107142857142858,
+      "bias_ci95": [
+        -25.31168831168831,
+        -16.9025974025974
+      ],
+      "mae": 21.107142857142858,
+      "mae_ci95": [
+        16.9025974025974,
+        25.31168831168831
+      ],
+      "rmse": 21.578119930620918,
+      "median_abs": 22.5,
+      "p95_abs": 28.0,
+      "within_rec_std": 1.4260266550626954,
+      "between_rec_bias_std": 4.222890331182999,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -32.45,
+      "bias_ci95": [
+        -35.02903225806452,
+        -29.870967741935484
+      ],
+      "mae": 32.45,
+      "mae_ci95": [
+        29.870967741935484,
+        35.02903225806452
+      ],
+      "rmse": 33.40090060597652,
+      "median_abs": 35.0,
+      "p95_abs": 43.0,
+      "within_rec_std": 7.382667424176977,
+      "between_rec_bias_std": 2.699649482266094,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -26.79692556634304,
+      "bias_ci95": [
+        -31.229753236245955,
+        -22.29534127744217
+      ],
+      "mae": 26.79692556634304,
+      "mae_ci95": [
+        22.29534127744217,
+        31.22975323624595
+      ],
+      "rmse": 28.1366220144117,
+      "median_abs": 25.0,
+      "p95_abs": 41.0,
+      "within_rec_std": 4.404347039619836,
+      "between_rec_bias_std": 6.685549625218585,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.27147487844408424,
+      "bias": -34.155728587319246,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 34.162402669632925,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 37.422467123457125,
+      "median_abs": 32.0,
+      "p95_abs": 67.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.08766233766233766,
+      "bias": -27.041471886059764,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 29.587023659581487,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 33.71194171469749,
+      "median_abs": 29.650613452757824,
+      "p95_abs": 58.97841007605844,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5438311688311688,
+      "bias": -27.041471886059764,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 29.587023659581487,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 33.71194171469749,
+      "median_abs": 29.650613452757824,
+      "p95_abs": 58.97841007605844,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 17.743894624198596,
+      "bias_ci95": [
+        15.639095157132118,
+        19.695615175175554
+      ],
+      "mae": 17.743894624198596,
+      "mae_ci95": [
+        15.639095157132118,
+        19.695615175175554
+      ],
+      "rmse": 17.939055909415963,
+      "median_abs": 18.21739823466571,
+      "p95_abs": 21.339952404550292,
+      "within_rec_std": 1.4175916039497922,
+      "between_rec_bias_std": 2.2198724970419623,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 6.162991482117987,
+      "bias_ci95": [
+        3.760788823112011,
+        8.565194141123962
+      ],
+      "mae": 8.360756973001697,
+      "mae_ci95": [
+        6.342713351577394,
+        10.378800594426
+      ],
+      "rmse": 10.114463657999817,
+      "median_abs": 7.564065915774407,
+      "p95_abs": 19.444397737202998,
+      "within_rec_std": 7.597545289437971,
+      "between_rec_bias_std": 2.4782365715070664,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": 11.93470372768567,
+      "bias_ci95": [
+        7.379460529880304,
+        15.995485274266512
+      ],
+      "mae": 13.037142727967142,
+      "mae_ci95": [
+        9.393154183805283,
+        16.409943669560818
+      ],
+      "rmse": 14.549943680831873,
+      "median_abs": 14.828900428448442,
+      "p95_abs": 20.88766603586757,
+      "within_rec_std": 4.507568446693881,
+      "between_rec_bias_std": 6.251495346349076,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.27147487844408424,
+      "bias": -0.24806084123809866,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 18.210131094800996,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 22.377741780610787,
+      "median_abs": 17.033852872569284,
+      "p95_abs": 45.05093510991501,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.08766233766233766,
+      "bias": -94.05091446217536,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 94.05091446217536,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 94.14350146064896,
+      "median_abs": 93.88488982415754,
+      "p95_abs": 99.94500743301865,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5438311688311688,
+      "bias": -94.05091446217536,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 94.05091446217536,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 94.14350146064896,
+      "median_abs": 93.88488982415754,
+      "p95_abs": 99.94500743301865,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 0.15813023931155698,
+      "bias_ci95": [
+        -7.07946050525156,
+        7.395720983874673
+      ],
+      "mae": 7.237590744563116,
+      "mae_ci95": [
+        3.9503854130617486,
+        10.366665836752928
+      ],
+      "rmse": 7.934216778626945,
+      "median_abs": 7.569854191645959,
+      "p95_abs": 12.149541435824027,
+      "within_rec_std": 0.9004571888747245,
+      "between_rec_bias_std": 7.880655463550169,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -9.764326708712648,
+      "bias_ci95": [
+        -22.08824684456934,
+        -1.2268163335200044
+      ],
+      "mae": 16.87148043289462,
+      "mae_ci95": [
+        11.371273798280718,
+        26.222224793312062
+      ],
+      "rmse": 23.448551065236344,
+      "median_abs": 11.091467896837521,
+      "p95_abs": 56.58262089207838,
+      "within_rec_std": 17.770904622791278,
+      "between_rec_bias_std": 10.831041212548374,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -4.819153990279872,
+      "bias_ci95": [
+        -12.684763097960921,
+        1.6550949457261332
+      ],
+      "mae": 12.070124406994777,
+      "mae_ci95": [
+        7.7098245256688545,
+        18.049508990958053
+      ],
+      "rmse": 17.526580032669255,
+      "median_abs": 8.25810102551808,
+      "p95_abs": 42.45516524869433,
+      "within_rec_std": 9.335680905833001,
+      "between_rec_bias_std": 10.697795920193888,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.27147487844408424,
+      "bias": -32.71028268060538,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 37.694820742373814,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 54.60282871518038,
+      "median_abs": 11.94819579578784,
+      "p95_abs": 98.47784314759234,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 1.995315884628191,
+      "bias_ci95": [
+        -0.26627935273982234,
+        3.7612777303540303
+      ],
+      "mae": 3.1903916302289894,
+      "mae_ci95": [
+        2.2967577979363027,
+        3.9428031756526463
+      ],
+      "rmse": 3.6115358316588253,
+      "median_abs": 3.070183352256578,
+      "p95_abs": 5.843428392120669,
+      "within_rec_std": 1.6561692387958216,
+      "between_rec_bias_std": 2.1566444971899683,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -3.855728218676074,
+      "bias_ci95": [
+        -5.477327939175974,
+        -2.1055550335057713
+      ],
+      "mae": 5.10209135028435,
+      "mae_ci95": [
+        3.680433276168938,
+        6.39173993142762
+      ],
+      "rmse": 9.437980836542991,
+      "median_abs": 1.9865845486026643,
+      "p95_abs": 19.54693987310188,
+      "within_rec_std": 8.369273644750628,
+      "between_rec_bias_std": 1.8383494201996429,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -0.9302061670239417,
+      "bias_ci95": [
+        -3.339785524052207,
+        1.4993314243638447
+      ],
+      "mae": 4.14624149025667,
+      "mae_ci95": [
+        3.185374113228937,
+        5.200794640261599
+      ],
+      "rmse": 7.145581618535623,
+      "median_abs": 2.6643582911202444,
+      "p95_abs": 14.329833227623936,
+      "within_rec_std": 5.012721441773225,
+      "between_rec_bias_std": 3.545983828743015,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 0.9988534896937644,
+      "bias_ci95": [
+        0.036562262135429235,
+        2.5659510286140623
+      ],
+      "mae": 1.528670305616256,
+      "mae_ci95": [
+        0.7341020355420541,
+        2.7475284907663937
+      ],
+      "rmse": 3.4174790319116055,
+      "median_abs": 0.6825191234126535,
+      "p95_abs": 5.311253402554645,
+      "within_rec_std": 2.67985940077134,
+      "between_rec_bias_std": 1.3632733828257013,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -0.239510889914647,
+      "bias_ci95": [
+        -0.5595737324093397,
+        0.0748733382983201
+      ],
+      "mae": 1.9637746979905417,
+      "mae_ci95": [
+        1.5953247371966452,
+        2.491076255936705
+      ],
+      "rmse": 3.357849629042191,
+      "median_abs": 1.404449363551386,
+      "p95_abs": 4.73300375963612,
+      "within_rec_std": 3.0763693312797047,
+      "between_rec_bias_std": 0.3309771830002518,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": 0.37766747403258716,
+      "bias_ci95": [
+        -0.24395422367099107,
+        1.2813290094110623
+      ],
+      "mae": 1.746926554218244,
+      "mae_ci95": [
+        1.1951813043339068,
+        2.3590956760547694
+      ],
+      "rmse": 3.3876990416034722,
+      "median_abs": 0.9822751156315235,
+      "p95_abs": 5.081703675772361,
+      "within_rec_std": 2.8781143660255224,
+      "between_rec_bias_std": 1.1696693589401754,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.0,
+      "bias": -0.2752094813084353,
+      "bias_ci95": [
+        -1.6581316108511899,
+        0.991346902960718
+      ],
+      "mae": 2.9446396827430985,
+      "mae_ci95": [
+        2.1946323168522035,
+        3.825538697758319
+      ],
+      "rmse": 5.588903638698001,
+      "median_abs": 1.65919637541014,
+      "p95_abs": 10.061720571114313,
+      "within_rec_std": 3.945417903899373,
+      "between_rec_bias_std": 2.7202267386509633,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 1.995315884628191,
+      "bias_ci95": [
+        -0.26627935273982234,
+        3.7612777303540303
+      ],
+      "mae": 3.1903916302289894,
+      "mae_ci95": [
+        2.2967577979363027,
+        3.9428031756526463
+      ],
+      "rmse": 3.6115358316588253,
+      "median_abs": 3.070183352256578,
+      "p95_abs": 5.843428392120669,
+      "within_rec_std": 1.6561692387958216,
+      "between_rec_bias_std": 2.1566444971899683,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -3.855728218676074,
+      "bias_ci95": [
+        -5.477327939175974,
+        -2.1055550335057713
+      ],
+      "mae": 5.10209135028435,
+      "mae_ci95": [
+        3.680433276168938,
+        6.39173993142762
+      ],
+      "rmse": 9.437980836542991,
+      "median_abs": 1.9865845486026643,
+      "p95_abs": 19.54693987310188,
+      "within_rec_std": 8.369273644750628,
+      "between_rec_bias_std": 1.8383494201996429,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -0.9302061670239417,
+      "bias_ci95": [
+        -3.339785524052207,
+        1.4993314243638447
+      ],
+      "mae": 4.14624149025667,
+      "mae_ci95": [
+        3.185374113228937,
+        5.200794640261599
+      ],
+      "rmse": 7.145581618535623,
+      "median_abs": 2.6643582911202444,
+      "p95_abs": 14.329833227623936,
+      "within_rec_std": 5.012721441773225,
+      "between_rec_bias_std": 3.545983828743015,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 0.42511877684557836,
+      "bias_ci95": [
+        -1.6846418764091289,
+        2.5659510286140623
+      ],
+      "mae": 1.9998263806670387,
+      "mae_ci95": [
+        0.7341020355420541,
+        3.265550725792024
+      ],
+      "rmse": 3.6118537349881126,
+      "median_abs": 1.0964790224330017,
+      "p95_abs": 5.311253402554645,
+      "within_rec_std": 2.6642551493493247,
+      "between_rec_bias_std": 2.032337333243897,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -1.264815770708447,
+      "bias_ci95": [
+        -2.569381926844645,
+        0.039750385427751486
+      ],
+      "mae": 2.6140994282158303,
+      "mae_ci95": [
+        1.799144058781887,
+        3.5704785726561186
+      ],
+      "rmse": 3.788487286408355,
+      "median_abs": 1.9881622422628382,
+      "p95_abs": 6.178360228603276,
+      "within_rec_std": 3.075596440003017,
+      "between_rec_bias_std": 1.310991085693637,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -0.4225830188530427,
+      "bias_ci95": [
+        -1.6471968151124836,
+        1.0100088918291281
+      ],
+      "mae": 2.3079568737740375,
+      "mae_ci95": [
+        1.4953970645993684,
+        3.10981813717719
+      ],
+      "rmse": 3.701510068628983,
+      "median_abs": 1.5786528621307596,
+      "p95_abs": 5.9459683755530355,
+      "within_rec_std": 2.869925794676171,
+      "between_rec_bias_std": 1.9076645011206055,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.0,
+      "bias": -0.6759832289610442,
+      "bias_ci95": [
+        -2.050576621474864,
+        0.6994442269989435
+      ],
+      "mae": 3.225609486215935,
+      "mae_ci95": [
+        2.5269470724783885,
+        4.0461223504677335
+      ],
+      "rmse": 5.687704518705205,
+      "median_abs": 2.1697486656265994,
+      "p95_abs": 9.944718076144177,
+      "within_rec_std": 3.941323618224698,
+      "between_rec_bias_std": 2.8586024628925193,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -1.5876623376623376,
+      "bias_ci95": [
+        -3.6298701298701297,
+        0.4090909090909091
+      ],
+      "mae": 2.3863636363636362,
+      "mae_ci95": [
+        0.8896103896103896,
+        4.347402597402597
+      ],
+      "rmse": 4.002839900961225,
+      "median_abs": 1.0,
+      "p95_abs": 9.0,
+      "within_rec_std": 2.2823739785056363,
+      "between_rec_bias_std": 2.206653163009126,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -6.155159240068037,
+      "bias_ci95": [
+        -7.633063087451468,
+        -4.617020703010442
+      ],
+      "mae": 6.5577566426654395,
+      "mae_ci95": [
+        5.071566157555897,
+        7.94475139913978
+      ],
+      "rmse": 10.681931894035111,
+      "median_abs": 4.0,
+      "p95_abs": 20.649999999999977,
+      "within_rec_std": 8.534489074107253,
+      "between_rec_bias_std": 1.6219525030174127,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -3.8714107888651874,
+      "bias_ci95": [
+        -5.906415159036956,
+        -1.8424502922957646
+      ],
+      "mae": 4.4720601395145385,
+      "mae_ci95": [
+        2.663301683803059,
+        6.302819871338532
+      ],
+      "rmse": 8.066176177766383,
+      "median_abs": 2.09153204824122,
+      "p95_abs": 15.0,
+      "within_rec_std": 5.408431526306444,
+      "between_rec_bias_std": 2.994249662319883,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 0.5236234847111757,
+      "bias_ci95": [
+        -0.31686164998083366,
+        1.6480063457435286
+      ],
+      "mae": 1.0924013395947063,
+      "mae_ci95": [
+        0.5571254694004376,
+        1.9475419383027128
+      ],
+      "rmse": 1.7313527762025864,
+      "median_abs": 0.6705105718880517,
+      "p95_abs": 3.8016014465265155,
+      "within_rec_std": 1.1020481746592283,
+      "between_rec_bias_std": 1.0465944286378832,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -0.8475101288168587,
+      "bias_ci95": [
+        -1.1879537148798291,
+        -0.6326995114104997
+      ],
+      "mae": 1.6267432010238139,
+      "mae_ci95": [
+        1.4869700120160114,
+        1.8411801575964601
+      ],
+      "rmse": 2.0827040181013254,
+      "median_abs": 1.3192489499216435,
+      "p95_abs": 4.002201112979497,
+      "within_rec_std": 1.8781254684376774,
+      "between_rec_bias_std": 0.2944582588738326,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -0.1641619848579031,
+      "bias_ci95": [
+        -0.7696065344794456,
+        0.6204838702326245
+      ],
+      "mae": 1.3604369011529964,
+      "mae_ci95": [
+        0.9494310849375218,
+        1.768541317439971
+      ],
+      "rmse": 1.9156689785057868,
+      "median_abs": 0.9679907674594475,
+      "p95_abs": 3.9829595257901174,
+      "within_rec_std": 1.4900868215484528,
+      "between_rec_bias_std": 1.0296416901851448,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.0,
+      "bias": -2.0147821333736946,
+      "bias_ci95": [
+        -3.541067609902882,
+        -0.7052873504849417
+      ],
+      "mae": 2.9137269455863106,
+      "mae_ci95": [
+        1.8151300916645667,
+        4.198987125452925
+      ],
+      "rmse": 5.858049277257241,
+      "median_abs": 1.312483099992484,
+      "p95_abs": 11.0,
+      "within_rec_std": 3.4492591739274485,
+      "between_rec_bias_std": 2.9075874515990137,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -33.626353982207064,
+      "bias_ci95": [
+        -50.47480794980928,
+        -17.70041019885571
+      ],
+      "mae": 33.626353982207064,
+      "mae_ci95": [
+        17.70041019885571,
+        50.47480794980928
+      ],
+      "rmse": 37.13585307867191,
+      "median_abs": 32.802330017089844,
+      "p95_abs": 57.629605484008785,
+      "within_rec_std": 1.8712827715104692,
+      "between_rec_bias_std": 15.642178956042182,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -34.49066824727244,
+      "bias_ci95": [
+        -38.07948797399347,
+        -30.771633172964123
+      ],
+      "mae": 34.53336466752089,
+      "mae_ci95": [
+        30.899722433709478,
+        38.07948797399347
+      ],
+      "rmse": 37.72734509462339,
+      "median_abs": 39.03158950805664,
+      "p95_abs": 54.583890914916985,
+      "within_rec_std": 14.830493697021002,
+      "between_rec_bias_std": 3.4539789431539947,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -34.05851111473975,
+      "bias_ci95": [
+        -42.2359340779193,
+        -26.500310369281035
+      ],
+      "mae": 34.07985932486398,
+      "mae_ci95": [
+        26.521124874152147,
+        42.2359340779193
+      ],
+      "rmse": 37.43276740884588,
+      "median_abs": 34.02251434326172,
+      "p95_abs": 57.31271457672119,
+      "within_rec_std": 8.350888234265735,
+      "between_rec_bias_std": 11.335370585185952,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -0.5339422272727271,
+      "bias_ci95": [
+        -1.284449850649351,
+        0.039174805194805914
+      ],
+      "mae": 0.7603788831168831,
+      "mae_ci95": [
+        0.40891466233766216,
+        1.3414091753246755
+      ],
+      "rmse": 0.9984382548480859,
+      "median_abs": 0.5757650000000041,
+      "p95_abs": 2.178487999999997,
+      "within_rec_std": 0.48574612969268605,
+      "between_rec_bias_std": 0.6861657408924279,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -1.010289012903226,
+      "bias_ci95": [
+        -1.4713016129032264,
+        -0.5492764129032257
+      ],
+      "mae": 1.5618759096774193,
+      "mae_ci95": [
+        1.315867380645161,
+        1.8078844387096777
+      ],
+      "rmse": 2.0672066362346433,
+      "median_abs": 1.2623299999999986,
+      "p95_abs": 3.911416200000006,
+      "within_rec_std": 1.7162468265947006,
+      "between_rec_bias_std": 0.46157648907759036,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -0.7728864077669902,
+      "bias_ci95": [
+        -1.1957891215923038,
+        -0.35230785169902873
+      ],
+      "mae": 1.1624243171521034,
+      "mae_ci95": [
+        0.7749629063810636,
+        1.5376770649407296
+      ],
+      "rmse": 1.6249347171600932,
+      "median_abs": 0.843634999999999,
+      "p95_abs": 3.152882000000001,
+      "within_rec_std": 1.1009964781436934,
+      "between_rec_bias_std": 0.6313746475412518,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.0,
+      "bias": -17.38872499730931,
+      "bias_ci95": [
+        -26.791933157138764,
+        -8.799801524797683
+      ],
+      "mae": 17.594466427971,
+      "mae_ci95": [
+        9.034240443191468,
+        26.905783467281964
+      ],
+      "rmse": 26.472492892910587,
+      "median_abs": 5.20824112182617,
+      "p95_abs": 56.14726047515869,
+      "within_rec_std": 4.7259423562047145,
+      "between_rec_bias_std": 18.478142120570006,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 19.988512957792206,
+      "bias_ci95": [
+        11.168355103896104,
+        29.9899300974026
+      ],
+      "mae": 19.988512957792206,
+      "mae_ci95": [
+        11.168355103896104,
+        29.9899300974026
+      ],
+      "rmse": 22.455750598203675,
+      "median_abs": 16.802372999999996,
+      "p95_abs": 37.288736,
+      "within_rec_std": 1.2909354929702592,
+      "between_rec_bias_std": 10.147941120356103,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 30.794491795454544,
+      "bias_ci95": [
+        28.84789650324675,
+        32.08794472727272
+      ],
+      "mae": 30.794491795454544,
+      "mae_ci95": [
+        28.84789650324675,
+        32.08794472727272
+      ],
+      "rmse": 33.187634911792856,
+      "median_abs": 31.244119999999995,
+      "p95_abs": 49.39587699999996,
+      "within_rec_std": 12.234188281670967,
+      "between_rec_bias_std": 1.722601567878614,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": 25.39150237662337,
+      "bias_ci95": [
+        18.766353462662337,
+        31.19787523295454
+      ],
+      "mae": 25.39150237662337,
+      "mae_ci95": [
+        18.766353462662337,
+        31.19787523295454
+      ],
+      "rmse": 28.33442999221245,
+      "median_abs": 22.731055000000005,
+      "p95_abs": 46.65308999999999,
+      "within_rec_std": 6.762561887320613,
+      "between_rec_bias_std": 9.064564370775777,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 0.912527188311688,
+      "bias_ci95": [
+        -0.11119562987013057,
+        1.940427597402597
+      ],
+      "mae": 1.2210378766233765,
+      "mae_ci95": [
+        0.6962152987012988,
+        1.9462385454545454
+      ],
+      "rmse": 1.4660333886499939,
+      "median_abs": 1.0358299999999971,
+      "p95_abs": 2.7491974999999957,
+      "within_rec_std": 0.49758299976912107,
+      "between_rec_bias_std": 1.031616357410674,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -0.8494961419354834,
+      "bias_ci95": [
+        -1.2902831419354839,
+        -0.3734864545454535
+      ],
+      "mae": 1.575440664516129,
+      "mae_ci95": [
+        1.3400642387096773,
+        1.8301022154340836
+      ],
+      "rmse": 2.005522753152792,
+      "median_abs": 1.3821000000000012,
+      "p95_abs": 3.698315999999997,
+      "within_rec_std": 1.722945393747127,
+      "between_rec_bias_std": 0.49997223872732477,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": 0.02866435275080903,
+      "bias_ci95": [
+        -0.7326568542021366,
+        0.8600367913149346
+      ],
+      "mae": 1.3988127378640776,
+      "mae_ci95": [
+        1.0254268777234032,
+        1.7846339064724919
+      ],
+      "rmse": 1.7574749600347948,
+      "median_abs": 1.1494725000000017,
+      "p95_abs": 3.013214600000006,
+      "within_rec_std": 1.1102641967581242,
+      "between_rec_bias_std": 1.1966505644543435,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.0,
+      "bias": 12.689530011345218,
+      "bias_ci95": [
+        6.0910924633697405,
+        19.890862421044854
+      ],
+      "mae": 13.37571453484603,
+      "mae_ci95": [
+        7.080199488981586,
+        20.38257193866777
+      ],
+      "rmse": 20.057822015589988,
+      "median_abs": 6.641975000000002,
+      "p95_abs": 42.607702,
+      "within_rec_std": 3.936413042039368,
+      "between_rec_bias_std": 14.232777073073535,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.00649350649350644,
+      "bias": -62.4705819210975,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 62.4705819210975,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 63.707701908820525,
+      "median_abs": 62.95959281921387,
+      "p95_abs": 79.79794073104858,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5032467532467533,
+      "bias": -62.4705819210975,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 62.4705819210975,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 63.707701908820525,
+      "median_abs": 62.95959281921387,
+      "p95_abs": 79.79794073104858,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 1.3470878993506494,
+      "bias_ci95": [
+        -0.011751837662337035,
+        2.4129703701298704
+      ],
+      "mae": 1.7232746720779217,
+      "mae_ci95": [
+        1.0335789740259733,
+        2.4129703701298704
+      ],
+      "rmse": 1.8756342988021886,
+      "median_abs": 1.783229999999996,
+      "p95_abs": 2.6772250000000013,
+      "within_rec_std": 0.10934364700359954,
+      "between_rec_bias_std": 1.3003167643453284,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 0.9820768225806451,
+      "bias_ci95": [
+        -0.06930336129032282,
+        2.033457006451613
+      ],
+      "mae": 2.0988571193548387,
+      "mae_ci95": [
+        1.8762459902597397,
+        2.2555610384615385
+      ],
+      "rmse": 2.557858838948305,
+      "median_abs": 1.9314100000000067,
+      "p95_abs": 4.499489000000001,
+      "within_rec_std": 2.003990951848897,
+      "between_rec_bias_std": 1.0557530269016275,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": 1.1639917281553396,
+      "bias_ci95": [
+        0.34112271941523536,
+        1.9161050309462075
+      ],
+      "mae": 1.911673634304207,
+      "mae_ci95": [
+        1.4813848893203883,
+        2.266583951537674
+      ],
+      "rmse": 2.2439289577356596,
+      "median_abs": 1.9314100000000067,
+      "p95_abs": 3.8588054999999994,
+      "within_rec_std": 1.0566672994262483,
+      "between_rec_bias_std": 1.1982963472933605,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2512155591572123,
+      "bias": -19.909795649194628,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 21.966896508501986,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 36.707943757563314,
+      "median_abs": 2.583887499999996,
+      "p95_abs": 73.1499006271362,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.009740259740259716,
+      "bias": -58.0325851606541,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 58.0325851606541,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 59.815890769470805,
+      "median_abs": 58.61359024047851,
+      "p95_abs": 81.97023696899416,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5048701298701299,
+      "bias": -58.0325851606541,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 58.0325851606541,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 59.815890769470805,
+      "median_abs": 58.61359024047851,
+      "p95_abs": 81.97023696899416,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 5.354437847402597,
+      "bias_ci95": [
+        5.187430863636364,
+        5.561794227272727
+      ],
+      "mae": 5.354437847402597,
+      "mae_ci95": [
+        5.187430863636364,
+        5.561794227272727
+      ],
+      "rmse": 5.359926549243184,
+      "median_abs": 5.322490000000002,
+      "p95_abs": 5.783949499999999,
+      "within_rec_std": 0.12848392249155147,
+      "between_rec_bias_std": 0.20187400513804193,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": 5.784845532258066,
+      "bias_ci95": [
+        4.918112675241159,
+        6.485685187096775
+      ],
+      "mae": 5.841249751612904,
+      "mae_ci95": [
+        5.022148700964631,
+        6.485685187096775
+      ],
+      "rmse": 6.116537224434025,
+      "median_abs": 6.131,
+      "p95_abs": 8.308749500000003,
+      "within_rec_std": 1.6917623872381768,
+      "between_rec_bias_std": 0.8364213303811756,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": 5.570338142394823,
+      "bias_ci95": [
+        5.135500984627832,
+        6.027285970064725
+      ],
+      "mae": 5.5986315210356,
+      "mae_ci95": [
+        5.186014748971485,
+        6.041523525889968
+      ],
+      "rmse": 5.751910171873402,
+      "median_abs": 5.460672499999994,
+      "p95_abs": 7.654063250000004,
+      "within_rec_std": 0.9101231548648642,
+      "between_rec_bias_std": 0.6455634866280088,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.25202593192868716,
+      "bias": -15.446879200432829,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 22.92512757746425,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 34.70535540479717,
+      "median_abs": 6.116810000000001,
+      "p95_abs": 69.02192649841308,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -1.5876623376623376,
+      "bias_ci95": [
+        -3.6298701298701297,
+        0.4090909090909091
+      ],
+      "mae": 2.3863636363636362,
+      "mae_ci95": [
+        0.8896103896103896,
+        4.347402597402597
+      ],
+      "rmse": 4.002839900961225,
+      "median_abs": 1.0,
+      "p95_abs": 9.0,
+      "within_rec_std": 2.2823739785056363,
+      "between_rec_bias_std": 2.206653163009126,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -6.211038961038961,
+      "bias_ci95": [
+        -7.675324675324675,
+        -4.724025974025974
+      ],
+      "mae": 6.613636363636363,
+      "mae_ci95": [
+        5.178571428571429,
+        7.987012987012987
+      ],
+      "rmse": 10.925812401070075,
+      "median_abs": 4.0,
+      "p95_abs": 20.649999999999977,
+      "within_rec_std": 8.808927793910925,
+      "between_rec_bias_std": 1.6002607468003587,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -3.8993506493506493,
+      "bias_ci95": [
+        -5.940097402597402,
+        -1.8506087662337665
+      ],
+      "mae": 4.5,
+      "mae_ci95": [
+        2.7009334415584414,
+        6.34752435064935
+      ],
+      "rmse": 8.227882592019162,
+      "median_abs": 2.0,
+      "p95_abs": 15.0,
+      "within_rec_std": 5.54565088620828,
+      "between_rec_bias_std": 3.009813809885998,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -3.2337662337662336,
+      "bias_ci95": [
+        -4.292207792207792,
+        -2.175324675324675
+      ],
+      "mae": 3.2467532467532467,
+      "mae_ci95": [
+        2.188311688311688,
+        4.305194805194805
+      ],
+      "rmse": 3.5593301573233087,
+      "median_abs": 3.0,
+      "p95_abs": 5.0,
+      "within_rec_std": 0.9511402400772073,
+      "between_rec_bias_std": 1.1313991743643812,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0,
+      "bias": -3.9516129032258065,
+      "bias_ci95": [
+        -4.35048231511254,
+        -3.598705501618123
+      ],
+      "mae": 3.958064516129032,
+      "mae_ci95": [
+        3.618122977346278,
+        4.35048231511254
+      ],
+      "rmse": 4.31015305468828,
+      "median_abs": 4.0,
+      "p95_abs": 7.0,
+      "within_rec_std": 1.6810677404131111,
+      "between_rec_bias_std": 0.3589466046559205,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.0,
+      "bias": -3.5938511326860842,
+      "bias_ci95": [
+        -4.145659646100846,
+        -2.898054121886359
+      ],
+      "mae": 3.603559870550162,
+      "mae_ci95": [
+        2.911003236245955,
+        4.150507519972484
+      ],
+      "rmse": 3.9538191769657844,
+      "median_abs": 4.0,
+      "p95_abs": 6.0,
+      "within_rec_std": 1.3161039902451592,
+      "between_rec_bias_std": 0.9125180301340077,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.0,
+      "bias": -3.746353322528363,
+      "bias_ci95": [
+        -4.808133796809691,
+        -2.610028917550532
+      ],
+      "mae": 4.051053484602917,
+      "mae_ci95": [
+        3.021066093687768,
+        5.0989679610231615
+      ],
+      "rmse": 6.451602642852719,
+      "median_abs": 3.0,
+      "p95_abs": 11.0,
+      "within_rec_std": 3.4308774382267204,
+      "between_rec_bias_std": 2.2292309869929476,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "per_frame"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": 2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": 0.003284072249589491,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.14610389610389607,
+      "bias": -48.20199619771863,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 48.20199619771863,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 49.362400327219085,
+      "median_abs": 47.0,
+      "p95_abs": 71.92499999999998,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.573051948051948,
+      "bias": -48.20199619771863,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 48.20199619771863,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 49.362400327219085,
+      "median_abs": 47.0,
+      "p95_abs": 71.92499999999998,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -20.20230263157895,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 20.20230263157895,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 20.615318700703586,
+      "median_abs": 21.0,
+      "p95_abs": 25.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": -29.15767973856209,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 29.15767973856209,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 29.90917624290933,
+      "median_abs": 30.3125,
+      "p95_abs": 37.9375,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": -24.69467213114754,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 24.69467213114754,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 25.70106762469568,
+      "median_abs": 24.0,
+      "p95_abs": 36.63749999999999,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2925445705024311,
+      "bias": -31.776489117983964,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 31.776489117983964,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 34.57764180177116,
+      "median_abs": 30.0,
+      "p95_abs": 56.5,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.14610389610389607,
+      "bias": -19.354200701030827,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 20.010740641897428,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 24.46980538065216,
+      "median_abs": 21.772586465821618,
+      "p95_abs": 41.044981851872905,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.573051948051948,
+      "bias": -19.354200701030827,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 20.010740641897428,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 24.46980538065216,
+      "median_abs": 21.772586465821618,
+      "p95_abs": 41.044981851872905,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 18.519750458575654,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 18.519750458575654,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 18.649212725762723,
+      "median_abs": 18.96212768868078,
+      "p95_abs": 20.974232630958994,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": 10.090672495636976,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 10.15148969265908,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 11.38802588270825,
+      "median_abs": 10.14610539670079,
+      "p95_abs": 19.874409828817463,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 14.291393316511336,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 14.321901615345373,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 15.43964324637692,
+      "median_abs": 15.243241275159107,
+      "p95_abs": 20.848673428365945,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2925445705024311,
+      "bias": 4.155320891982596,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 16.035721390812945,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 18.626682990990638,
+      "median_abs": 15.750905497995717,
+      "p95_abs": 32.24111073002602,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.14610389610389607,
+      "bias": -93.480018289605,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 93.480018289605,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 93.54145115956125,
+      "median_abs": 93.47948926658175,
+      "p95_abs": 99.12070617046743,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.573051948051948,
+      "bias": -93.480018289605,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 93.480018289605,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 93.54145115956125,
+      "median_abs": 93.47948926658175,
+      "p95_abs": 99.12070617046743,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.7860644885666038,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 7.299855137504476,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 7.951705386883669,
+      "median_abs": 8.125661875357466,
+      "p95_abs": 11.028387773705532,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": -3.4030166483693587,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 12.312637709161233,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 18.058306632978926,
+      "median_abs": 7.756305914284027,
+      "p95_abs": 49.433401471135625,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": -1.3153434260275019,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 9.814464099679832,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 13.96771160764154,
+      "median_abs": 8.077021161435248,
+      "p95_abs": 26.975883395831964,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2925445705024311,
+      "bias": -29.080875486876163,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 35.019550871673324,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 52.65309279136087,
+      "median_abs": 10.721055145326787,
+      "p95_abs": 97.29297849268823,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 2.987969907798566,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.1110879395201625,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.4023650382014514,
+      "median_abs": 2.7609117060646184,
+      "p95_abs": 5.205673712615578,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.03384783270044761,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.3989223655538965,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.151799130566015,
+      "median_abs": 0.9358655925706643,
+      "p95_abs": 4.283661835820922,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.5109088702495068,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.2550051525370294,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.8466056410644787,
+      "median_abs": 2.137675065119538,
+      "p95_abs": 5.175222329590429,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.3044553085423827,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.3417743831832738,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.1103190569850137,
+      "median_abs": 0.6132300624327343,
+      "p95_abs": 4.823872282675003,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": 0.5959712299171428,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.9065191791454401,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.1115122621870746,
+      "median_abs": 0.8720069974483238,
+      "p95_abs": 2.233669675769974,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 0.949051819920541,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.1234332480429836,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.6849859426970926,
+      "median_abs": 0.8336019176826213,
+      "p95_abs": 4.005731193016288,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": 1.2295190502982185,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.6882901593175157,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.33812934282672,
+      "median_abs": 1.075078908399469,
+      "p95_abs": 5.039115641520553,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 2.987969907798566,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.1110879395201625,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.4023650382014514,
+      "median_abs": 2.7609117060646184,
+      "p95_abs": 5.205673712615578,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.03384783270044761,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.3989223655538965,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.151799130566015,
+      "median_abs": 0.9358655925706643,
+      "p95_abs": 4.283661835820922,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.5109088702495068,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.2550051525370294,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.8466056410644787,
+      "median_abs": 2.137675065119538,
+      "p95_abs": 5.175222329590429,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.7379974239524427,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.8754455238801346,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.3964237822918446,
+      "median_abs": 1.6462881847446056,
+      "p95_abs": 4.823872282675003,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": -0.5038083465529982,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.5087605733716822,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.7710318175344832,
+      "median_abs": 1.408270360339742,
+      "p95_abs": 3.062217785992246,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 0.11505879153495928,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.6915019257562227,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.106045514619441,
+      "median_abs": 1.408270360339742,
+      "p95_abs": 4.0524337930940995,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": 0.8118378127652096,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.97279089281922,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.5032547643454355,
+      "median_abs": 1.6488057967910095,
+      "p95_abs": 5.039115641520553,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -0.14884868421052633,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.2129934210526316,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.598917705495617,
+      "median_abs": 1.0,
+      "p95_abs": 3.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.1699942972220434,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.5120995603799385,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.3056810815842725,
+      "median_abs": 2.0,
+      "p95_abs": 6.5,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -1.159421490716285,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.8625464907162852,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.5965424358261058,
+      "median_abs": 1.125,
+      "p95_abs": 5.75,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.1259696601918594,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.1824494555190384,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.8222570351645635,
+      "median_abs": 0.6132300624327343,
+      "p95_abs": 4.279414352626745,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": 0.2940148206166062,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.6737207870967328,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.834323909065472,
+      "median_abs": 0.6278978969715467,
+      "p95_abs": 1.384423417083923,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 0.7086283800114865,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.9272511398842426,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.415646864455342,
+      "median_abs": 0.6278978969715467,
+      "p95_abs": 3.6668686143905376,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": -0.22386285266707262,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.3941309209235544,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.090252226071228,
+      "median_abs": 1.0,
+      "p95_abs": 4.3395920214146315,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -32.4391189782243,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 32.4391189782243,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 36.036026708884066,
+      "median_abs": 30.965534210205078,
+      "p95_abs": 56.113280963897694,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -27.73306708900552,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 27.73306708900552,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 30.870749065683597,
+      "median_abs": 30.490447998046875,
+      "p95_abs": 47.36018590927124,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -30.08609303361491,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 30.08609303361491,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 33.55293108537472,
+      "median_abs": 30.871851921081543,
+      "p95_abs": 55.931031227111816,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -0.2662982220394739,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.5519983240131585,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.7293302616714957,
+      "median_abs": 0.385469999999998,
+      "p95_abs": 1.493141000000008,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": -0.15925061356209197,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.8019743521241824,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.0122032053139822,
+      "median_abs": 0.7301824999999909,
+      "p95_abs": 1.931371249999998,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": -0.2125989299180331,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.6773961348360656,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.8826361505774417,
+      "median_abs": 0.5381220000000013,
+      "p95_abs": 1.6293750000000102,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": -15.124819303520416,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 15.357599512880022,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 23.714245795373163,
+      "median_abs": 3.722391250000001,
+      "p95_abs": 55.48608207702637,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 20.772198805921054,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 20.772198805921054,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 23.166213289378213,
+      "median_abs": 17.030679375,
+      "p95_abs": 37.80295424999998,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 37.47166849671053,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 37.47166849671053,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 38.254738779074046,
+      "median_abs": 38.39153,
+      "p95_abs": 48.302532499999984,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 29.12193365131579,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 29.12193365131579,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 31.62355512291554,
+      "median_abs": 31.52822875000001,
+      "p95_abs": 46.73522,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.171715499177631,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.2940890550986832,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.5718388612029992,
+      "median_abs": 1.0976024999999936,
+      "p95_abs": 2.7503682999999985,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": -0.02792626143790774,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.8283715359477126,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.0488603985633642,
+      "median_abs": 0.7382687500000031,
+      "p95_abs": 2.145165624999997,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 0.569927993032787,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.0604668241803274,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.33534487521483,
+      "median_abs": 0.9200162499999962,
+      "p95_abs": 2.7189948750000004,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": 14.822489109811167,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 15.068161266625616,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 22.362839662725168,
+      "median_abs": 3.2648652499999997,
+      "p95_abs": 44.38376024999994,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.01948051948051943,
+      "bias": -59.97943243127785,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 59.97943243127785,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 60.608908512622854,
+      "median_abs": 62.18562698364258,
+      "p95_abs": 72.56782143115997,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5097402597402597,
+      "bias": -59.97943243127785,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 59.97943243127785,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 60.608908512622854,
+      "median_abs": 62.18562698364258,
+      "p95_abs": 72.56782143115997,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.4162793075657902,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.744202212171054,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.9121451138629195,
+      "median_abs": 1.7856524999999976,
+      "p95_abs": 2.6869865000000033,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": 1.8888794910130724,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.174440863562092,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.430926793576716,
+      "median_abs": 2.171368749999999,
+      "p95_abs": 3.867594999999998,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 1.6533541536885252,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.9600268471311486,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.187817547859337,
+      "median_abs": 2.1508389999999977,
+      "p95_abs": 3.671700475000001,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2609400324149108,
+      "bias": -18.755748421596394,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 21.172593169951657,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 34.92313944326886,
+      "median_abs": 2.659194999999997,
+      "p95_abs": 69.31904792785645,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.022727272727272707,
+      "bias": -54.59467835283755,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 54.59467835283755,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 55.59049486715079,
+      "median_abs": 56.74827575683594,
+      "p95_abs": 66.82027244567871,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5113636363636364,
+      "bias": -54.59467835283755,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 54.59467835283755,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 55.59049486715079,
+      "median_abs": 56.74827575683594,
+      "p95_abs": 66.82027244567871,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 5.436160962171052,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 5.436160962171052,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 5.440131822540278,
+      "median_abs": 5.405149999999992,
+      "p95_abs": 5.779316549999999,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": 6.584253863562092,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 6.584253863562092,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 6.714088589075838,
+      "median_abs": 6.826158750000005,
+      "p95_abs": 8.215364687500003,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 6.01208953237705,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 6.01208953237705,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 6.112478502298894,
+      "median_abs": 5.760957000000005,
+      "p95_abs": 7.885755562499996,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2617504051863857,
+      "bias": -14.012759132221845,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 22.06407552025697,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 32.34304834211546,
+      "median_abs": 6.815700000000007,
+      "p95_abs": 65.22153425216675,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -0.14884868421052633,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.2129934210526316,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.598917705495617,
+      "median_abs": 1.0,
+      "p95_abs": 3.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.1759868421052633,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.518092105263158,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.3128413428894983,
+      "median_abs": 2.0,
+      "p95_abs": 6.5,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -1.1624177631578947,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.8655427631578947,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.601101266012654,
+      "median_abs": 1.125,
+      "p95_abs": 5.75,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.8026315789473686,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.8026315789473686,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.0851405324981807,
+      "median_abs": 3.0,
+      "p95_abs": 4.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": -2.9648692810457518,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.9648692810457518,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.0751414761014195,
+      "median_abs": 3.0,
+      "p95_abs": 4.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": -2.884016393442623,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.884016393442623,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.0801286698692993,
+      "median_abs": 3.0,
+      "p95_abs": 4.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": -2.0246305418719213,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.375615763546798,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.8510865615201495,
+      "median_abs": 2.0,
+      "p95_abs": 4.5,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "upper_q_1s"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012903225806451646,
+      "bias": 2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.012944983818770184,
+      "bias": 2.0,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B0_constant_101",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.012965964343598091,
+      "bias": 0.003284072249589491,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.0,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.0,
+      "median_abs": 2.0,
+      "p95_abs": 2.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.987012987012987,
+      "empty_H_p95": 101.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.6623376623376623,
+      "bias": -47.58653846153846,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 47.58653846153846,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 48.61890657885137,
+      "median_abs": 48.0,
+      "p95_abs": 68.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.8311688311688312,
+      "bias": -47.58653846153846,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 47.58653846153846,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 48.61890657885137,
+      "median_abs": 48.0,
+      "p95_abs": 68.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.09740259740259738,
+      "bias": -20.81294964028777,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 20.81294964028777,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 21.21828992492396,
+      "median_abs": 18.25,
+      "p95_abs": 25.5,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.7483870967741936,
+      "bias": -35.1025641025641,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 35.1025641025641,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 35.45878340429661,
+      "median_abs": 36.0,
+      "p95_abs": 39.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.4239482200647249,
+      "bias": -23.9438202247191,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 23.9438202247191,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 25.041054773257923,
+      "median_abs": 24.5,
+      "p95_abs": 38.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B1_std_ranging",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.6272285251215559,
+      "bias": -29.28913043478261,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 29.28913043478261,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 31.9328907377576,
+      "median_abs": 25.0,
+      "p95_abs": 51.549999999999955,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.7272727272727273,
+      "bias": -30.046752038059335,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 30.046752038059335,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 30.779754057824118,
+      "median_abs": 30.859882505812408,
+      "p95_abs": 40.76277343000696,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.8636363636363636,
+      "bias": -30.046752038059335,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 30.046752038059335,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 30.779754057824118,
+      "median_abs": 30.859882505812408,
+      "p95_abs": 40.76277343000696,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.025974025974025983,
+      "bias": 17.737575804662697,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 17.737575804662697,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 17.885047096879017,
+      "median_abs": 18.431302465946125,
+      "p95_abs": 20.458802690174252,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.8709677419354839,
+      "bias": 4.009487386200417,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 6.249767197859637,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 8.274217787581565,
+      "median_abs": 4.597072298529554,
+      "p95_abs": 19.187314066802543,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.44983818770226536,
+      "bias": 16.122506578961254,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 16.38606890974469,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 17.038104363034897,
+      "median_abs": 17.49295523430095,
+      "p95_abs": 20.35487765229487,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B2_leading_edge",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.6564019448946515,
+      "bias": 6.975766664268495,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 19.09243066158061,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 20.505522376599313,
+      "median_abs": 19.16462714724836,
+      "p95_abs": 32.75686276524582,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.26948051948051943,
+      "bias": -94.13773339873347,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 94.13773339873347,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 94.2013527096971,
+      "median_abs": 93.59205785853815,
+      "p95_abs": 99.616563424016,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.6347402597402597,
+      "bias": -94.13773339873347,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 94.13773339873347,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 94.2013527096971,
+      "median_abs": 93.59205785853815,
+      "p95_abs": 99.616563424016,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.1881106903574626,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 7.2590632528528065,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 7.899305716851758,
+      "median_abs": 7.548123140833113,
+      "p95_abs": 11.675494019230179,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.8258064516129032,
+      "bias": -1.0070565192243035,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 13.359435322365535,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 20.46489627173666,
+      "median_abs": 9.922795308347034,
+      "p95_abs": 60.62793364627099,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.42071197411003236,
+      "bias": 0.00783407215239191,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 8.179231106913385,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 10.777738314119903,
+      "median_abs": 7.552920318621972,
+      "p95_abs": 11.863160706391197,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "B3_residual_energy",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.5275526742301458,
+      "bias": -36.326218553832724,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 41.35361020753005,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 59.12761287101553,
+      "median_abs": 11.316223885555985,
+      "p95_abs": 98.5525344901351,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.2142857142857143,
+      "bias": 3.0426661238904225,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.0596330261377105,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.222110288046402,
+      "median_abs": 3.204461856216099,
+      "p95_abs": 4.645514950617655,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.551948051948052,
+      "bias": -0.5538351916255827,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.0107669422556327,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.5423645491377478,
+      "median_abs": 0.881416954935105,
+      "p95_abs": 2.0465992071895007,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.3831168831168831,
+      "bias": 1.7365682777293465,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.3155711325173765,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.734154982975464,
+      "median_abs": 2.0164050702901335,
+      "p95_abs": 4.545598972922704,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.11038961038961037,
+      "bias": 0.33634502368563257,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.7082777690058591,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.059794146805406,
+      "median_abs": 0.46499631906559813,
+      "p95_abs": 2.5675554197807404,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.23225806451612907,
+      "bias": -0.6564562799169332,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.9089786029811342,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.2102507500644877,
+      "median_abs": 0.6709446585534664,
+      "p95_abs": 2.630508457164526,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.17152103559870546,
+      "bias": -0.12515245728587257,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.8015722972990533,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.1322225382540225,
+      "median_abs": 0.5707537827597662,
+      "p95_abs": 2.603276954024693,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_default",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.27714748784440846,
+      "bias": 0.6679572728775615,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.4465493795669488,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.980022532239185,
+      "median_abs": 0.9381318482110217,
+      "p95_abs": 4.287968597723077,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.2142857142857143,
+      "bias": 3.0426661238904225,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.0596330261377105,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.222110288046402,
+      "median_abs": 3.204461856216099,
+      "p95_abs": 4.645514950617655,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.551948051948052,
+      "bias": -0.5538351916255827,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.0107669422556327,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.5423645491377478,
+      "median_abs": 0.881416954935105,
+      "p95_abs": 2.0465992071895007,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.3831168831168831,
+      "bias": 1.7365682777293465,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.3155711325173765,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.734154982975464,
+      "median_abs": 2.0164050702901335,
+      "p95_abs": 4.545598972922704,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.11038961038961037,
+      "bias": -0.2907036514778174,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.3353264441693091,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.804017532786397,
+      "median_abs": 0.6695577186469635,
+      "p95_abs": 3.3071059797872744,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.17741935483870963,
+      "bias": -1.7224147118074937,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.8951427339447127,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.3643737155179654,
+      "median_abs": 1.6965572038637333,
+      "p95_abs": 4.367021261752626,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.14401294498381878,
+      "bias": -0.980847924415563,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.6051811774258837,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.092946295158887,
+      "median_abs": 1.1378029645543677,
+      "p95_abs": 4.070942570234199,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_nested",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2633711507293355,
+      "bias": 0.15514564743819456,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.9021538759239776,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.382087010046756,
+      "median_abs": 1.832825714831671,
+      "p95_abs": 4.38101118243614,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.237012987012987,
+      "bias": -0.5617021276595745,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.0340425531914894,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.4868215420393736,
+      "median_abs": 1.0,
+      "p95_abs": 3.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.5454545454545454,
+      "bias": -2.9876756867480263,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.1019614010337406,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.774647619291011,
+      "median_abs": 3.0,
+      "p95_abs": 6.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.39123376623376627,
+      "bias": -1.4673989230525963,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.806065589719263,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.5893191130615536,
+      "median_abs": 1.5,
+      "p95_abs": 4.5,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.08441558441558439,
+      "bias": 0.287272404627591,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.6817002543621514,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.973315769079113,
+      "median_abs": 0.5554947369593819,
+      "p95_abs": 2.201148060558926,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.14193548387096777,
+      "bias": -0.8003235043535055,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.9828097305094092,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.269631019093763,
+      "median_abs": 0.7305357407857613,
+      "p95_abs": 2.648276332473543,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.11326860841423947,
+      "bias": -0.24064823732308718,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.827859233659908,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.1269209304114878,
+      "median_abs": 0.6227056232487911,
+      "p95_abs": 2.4012782186618673,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "fsb_rimcircle_hybrid",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.25202593192868716,
+      "bias": -0.7390572374840472,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.22528868492996,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.8649263388906856,
+      "median_abs": 0.7236427336755611,
+      "p95_abs": 3.9906244801466775,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.17207792207792205,
+      "bias": -34.08190386155072,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 34.08190386155072,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 38.08736599123109,
+      "median_abs": 33.251102447509766,
+      "p95_abs": 56.93615036010742,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.8603896103896104,
+      "bias": -43.049814357314,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 43.049814357314,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 43.90813338929789,
+      "median_abs": 44.59375190734863,
+      "p95_abs": 55.93273525238037,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.5162337662337662,
+      "bias": -35.37593121496623,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 35.37593121496623,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 38.980972768634906,
+      "median_abs": 33.66682434082031,
+      "p95_abs": 56.82091207504273,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -0.5434718305921051,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.6806039555921061,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 0.9114878413178339,
+      "median_abs": 0.4698750000000018,
+      "p95_abs": 1.879121250000008,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.058064516129032295,
+      "bias": -0.9561890513698628,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.251408534246575,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.5382411412418013,
+      "median_abs": 0.9936500000000024,
+      "p95_abs": 2.857048000000003,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.035598705501618144,
+      "bias": -0.7456755696308722,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 0.9602598901006716,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.2581896296471329,
+      "median_abs": 0.6755175000000051,
+      "p95_abs": 2.5140187499999946,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_cnn_sim2real",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2755267423014587,
+      "bias": -12.289094118075992,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 12.432150331722523,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 22.529109468103407,
+      "median_abs": 1.6276205000000061,
+      "p95_abs": 56.544342041015625,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.0357142857142857,
+      "bias": 19.517851434343434,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 19.517851434343434,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 21.895783354976476,
+      "median_abs": 13.654944999999998,
+      "p95_abs": 36.104561000000004,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.9415584415584416,
+      "bias": 35.17836319444444,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 35.17836319444444,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 36.34671337555769,
+      "median_abs": 40.4063525,
+      "p95_abs": 43.428573749999984,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.48863636363636365,
+      "bias": 20.41273782063492,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 20.41273782063492,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 22.967805414434252,
+      "median_abs": 20.371722500000004,
+      "p95_abs": 36.42945,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 0.88865675,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.178700789473684,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.391863675432661,
+      "median_abs": 0.9515852500000008,
+      "p95_abs": 2.4412375500000016,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.058064516129032295,
+      "bias": -0.8402302140410954,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.2244964845890411,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.493267257731807,
+      "median_abs": 1.132307499999996,
+      "p95_abs": 2.6149800000000027,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.035598705501618144,
+      "bias": 0.04161817030201366,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.2011376065436241,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.4424356262261795,
+      "median_abs": 1.0289850000000058,
+      "p95_abs": 2.501640000000009,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "ml_v2_cnn",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2617504051863857,
+      "bias": 7.085419147091108,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 7.844007054884742,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 13.55595294921875,
+      "median_abs": 1.7560819999999921,
+      "p95_abs": 35.371340000000004,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.7857142857142857,
+      "bias": -61.09623187961,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 61.09623187961,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 61.668824508441176,
+      "median_abs": 57.30063819885254,
+      "p95_abs": 76.55758595466614,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.8928571428571429,
+      "bias": -61.09623187961,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 61.09623187961,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 61.668824508441176,
+      "median_abs": 57.30063819885254,
+      "p95_abs": 76.55758595466614,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 1.346936087171052,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.7224286529605264,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.8731175906862418,
+      "median_abs": 1.7605662499999966,
+      "p95_abs": 2.6346267999999924,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.08387096774193548,
+      "bias": 1.0561301320422536,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.877884610915493,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.276736670599912,
+      "median_abs": 1.7691150000000064,
+      "p95_abs": 3.7766149999999925,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.04854368932038833,
+      "bias": 1.206478789115646,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.7975128231292519,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.077874868106829,
+      "median_abs": 1.7691150000000064,
+      "p95_abs": 3.2984825000000058,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_anchored",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.4700162074554295,
+      "bias": -5.080950727911713,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 7.781787223324558,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 19.68947102499249,
+      "median_abs": 2.010655,
+      "p95_abs": 57.29986915588379,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": NaN,
+      "abstain_rate": 1.0,
+      "bias": NaN,
+      "bias_ci95": NaN,
+      "mae": NaN,
+      "mae_ci95": NaN,
+      "rmse": NaN,
+      "median_abs": NaN,
+      "p95_abs": NaN,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.8084415584415584,
+      "bias": -56.257987507319044,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 56.257987507319044,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 56.84555782985703,
+      "median_abs": 51.54391860961914,
+      "p95_abs": 68.36710815429687,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.9042207792207793,
+      "bias": -56.257987507319044,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 56.257987507319044,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 56.84555782985703,
+      "median_abs": 51.54391860961914,
+      "p95_abs": 68.36710815429687,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": 5.347908664473684,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 5.347908664473684,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 5.352410079003826,
+      "median_abs": 5.337420000000009,
+      "p95_abs": 5.730754949999999,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.06451612903225812,
+      "bias": 5.783823153448277,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 5.795651670689657,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 5.998772132576332,
+      "median_abs": 6.15625,
+      "p95_abs": 7.420960000000008,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.03883495145631066,
+      "bias": 5.560728869528621,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 5.566503734848486,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 5.677175153734094,
+      "median_abs": 5.403836500000004,
+      "p95_abs": 7.013324499999999,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "physics_selfcal",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.4708265802269044,
+      "bias": -0.02472942485730986,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 10.146591855178904,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 17.924396183286138,
+      "median_abs": 5.619667499999991,
+      "p95_abs": 51.003509521484375,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.237012987012987,
+      "bias": -0.5617021276595745,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.0340425531914894,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 1.4868215420393736,
+      "median_abs": 1.0,
+      "p95_abs": 3.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_motion",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.5422077922077921,
+      "bias": -3.021276595744681,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.1347517730496453,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.808817690383928,
+      "median_abs": 3.0,
+      "p95_abs": 6.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "glass_all",
+      "n_frames": 616,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.38961038961038963,
+      "bias": -1.4840425531914894,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 1.821808510638298,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 2.6118592057456502,
+      "median_abs": 1.5,
+      "p95_abs": 5.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_static",
+      "n_frames": 308,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.012987012987012991,
+      "bias": -3.320723684210526,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.320723684210526,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.5421568288261884,
+      "median_abs": 3.25,
+      "p95_abs": 5.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_motion",
+      "n_frames": 310,
+      "n_recordings": 4.0,
+      "abstain_rate": 0.11290322580645162,
+      "bias": -3.909090909090909,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.909090909090909,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 4.0416018426541545,
+      "median_abs": 4.0,
+      "p95_abs": 6.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "paper_all",
+      "n_frames": 618,
+      "n_recordings": 8.0,
+      "abstain_rate": 0.06310679611650483,
+      "bias": -3.6001727115716755,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 3.6001727115716755,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.7875922328413063,
+      "median_abs": 4.0,
+      "p95_abs": 5.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    },
+    {
+      "estimator": "rimcircle",
+      "subset": "all_cup",
+      "n_frames": 1234,
+      "n_recordings": 16.0,
+      "abstain_rate": 0.2260940032414911,
+      "bias": -2.7670157068062826,
+      "bias_ci95": [
+        NaN,
+        NaN
+      ],
+      "mae": 2.9,
+      "mae_ci95": [
+        NaN,
+        NaN
+      ],
+      "rmse": 3.3739454431574827,
+      "median_abs": 3.0,
+      "p95_abs": 5.0,
+      "within_rec_std": NaN,
+      "between_rec_bias_std": NaN,
+      "empty_n_frames": 154,
+      "empty_false_positive_rate": 0.0,
+      "empty_H_p95": 0.0,
+      "output": "settled"
+    }
+  ]
+}
