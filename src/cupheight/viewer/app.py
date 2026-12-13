@@ -86,7 +86,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.explain = ExplainPanel()
         self.info = InfoPanel()
         self.params = ParamsPanel(self.settings)
-        left = QtWidgets.QTabWidget()
+        left = self.left_tabs = QtWidgets.QTabWidget()
         left.addTab(self.explain, "Explain")
         left.addTab(self.info, "Info")
         left.addTab(self.params, "Parameters")
@@ -94,7 +94,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.timeline = TimelineView()
         self._dock(left, "Walkthrough", QtCore.Qt.DockWidgetArea.LeftDockWidgetArea)
         self._dock(self.detail, "Selected zone", QtCore.Qt.DockWidgetArea.RightDockWidgetArea)
-        self._dock(self.timeline, "Timeline", QtCore.Qt.DockWidgetArea.BottomDockWidgetArea)
+        self.timeline_dock = self._dock(self.timeline, "Timeline", QtCore.Qt.DockWidgetArea.BottomDockWidgetArea)
         self.resizeDocks([self.findChild(QtWidgets.QDockWidget, "Walkthrough")], [430],
                          QtCore.Qt.Orientation.Horizontal)
         self.resizeDocks([self.findChild(QtWidgets.QDockWidget, "Selected zone")], [470],

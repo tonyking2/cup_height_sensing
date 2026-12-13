@@ -70,3 +70,36 @@ $VPY/python -m pytest tests/test_viewer_pipeline.py tests/test_viewer_gui.py
 **Keys:** ←/→ step, Space play, U next "height uncertain", C next decision change, H select highest zone, F5 re-run, Ctrl+S screenshot.
 
 **Exports:** per-frame CSV and zone-fit CSV are written to `reports/viewer/`.
+
+## FSB Live (real-time viewer)
+`scripts/21_live_viewer.py` is the live variant. It subscribes to the sensor SBC over the ZeroMQ V2 protocol ([docs/VL53L8CH_CNH_ZMQ_V2_Client_Protocol_Reference.md](docs/VL53L8CH_CNH_ZMQ_V2_Client_Protocol_Reference.md)) and runs the same estimator on every frame. It has the same panels as the file viewer, plus a large live output: *No vessel* / *Height uncertain* / *### mm*.
+
+```bash
+VPY=/home/tony/venv/pyqt6/bin
+$VPY/python scripts/21_live_viewer.py                      # host orangepi, PUB 5555, REP 5556
+$VPY/python scripts/21_live_viewer.py --host 192.168.1.84 --tray-frames 48
+$VPY/python scripts/21_live_viewer.py --headless --yes --csv live.csv   # console output, no GUI
+```
+
+**Tray capture (replaces `base_black_*.h5`).**
+- The estimator needs an empty-tray reference from the live sensor. Use **Tray ▸ Capture tray…** (or `--headless`, which prompts). It samples *N* frames: 32 by default, set in the Tray tab or with `--tray-frames`.
+- The capture is **validated** before use:
+  - the standard-ranging tray must be flat (a vessel adds ≥ 15 mm residual);
+  - the tray onset fit must be single-surface;
+  - each half of the capture, used as the reference for the other, must show no presence (this catches hands and motion);
+  - there must be no lost frames;
+  - and it is compared with the previous capture.
+- Accepted captures are saved to `data/tray_captures/` in the recordings' `.h5` format, so they also open in `20_viewer.py` and work there as empty references.
+- The newest capture whose sensor configuration matches is **loaded automatically** on the next start.
+
+**Live behaviour:**
+- **Pause:** press Space, or click the timeline or slider. This freezes the display so you can inspect the last 60 s; acquisition and estimation keep running. **Go live** (L) returns to the newest frame.
+- **Re-run** applies new parameters to the whole history.
+- **Status:** the toolbar shows connection state, frame rate, sequence gaps, publisher restarts and latency. The *Event log* tab lists events.
+- **Configuration changes:** if the sensor configuration changes and no longer matches the tray reference, estimation is suspended until the tray is captured again.
+- **Study-configuration warning:** the app also warns if the configuration differs from the study's (start_bin −3, 15 Hz, 14 ms). For example, with `start_bin = 0`, tall rims fall outside the CNH window.
+- **Per-frame fitting:**
+  - Live processing fits each frame on its own, in worker processes, so results don't depend on timing.
+  - **File ▸ Save history as .h5**, then opening it in `20_viewer.py` with *fit_mode = each frame separately* and the saved tray capture chosen as the empty reference (Parameters ▸ Choose empty recordings…), reproduces them. The exception is the first second of the saved history, whose live windows included earlier frames.
+  - On the study recordings this mode reads about 0.5–1 mm differently on paper; glass is unchanged.
+- **WSL:** the host name must resolve inside WSL (Linux `/etc/hosts`, not only the Windows hosts file), or pass `--host <IP>`.

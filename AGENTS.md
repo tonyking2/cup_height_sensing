@@ -195,13 +195,43 @@ All of these are validated at **one real height only**; height tracking is shown
 | `scripts/15_evaluate_study2.py` | `experiments/<date>_evaluation2/`, `reports/metrics_table_study2.md`, `reports/figures/eval2_*` |
 | `scripts/16_guide_figures.py` | `reports/figures/guide_*`, `experiments/<date>_guide/guide_numbers.json`. Feeds [reports/algorithm_guide_study2.md](reports/algorithm_guide_study2.md), the textbook-style FSB guide |
 | `scripts/20_viewer.py` | FSB Explorer GUI (`cupheight.viewer`). Runs in `/home/tony/venv/pyqt6` (PyQt6 + pyqtgraph), not py312. |
+| `scripts/21_live_viewer.py` | FSB Live: real-time GUI fed by the sensor SBC over ZMQ V2 (`cupheight.viewer.live_app`, `cupheight.live`); `--headless` for console output. Runs in `/home/tony/venv/pyqt6` (+ pyzmq). Tray captures → `data/tray_captures/`. |
 
 **Viewer (`cupheight.viewer`):**
-- `pipeline.run_pipeline` is Qt-free and reproduces the `12_fsb_loro` per-frame predictions exactly. Keep it in sync if the estimator wiring changes.
+- `pipeline.run_pipeline` is Qt-free: `FrameProcessor` (per-frame part) + `apply_temporal` (causal windows).
+  - It reproduced the `12_fsb_loro` per-frame predictions to 1e-14 in py312 (torch 2.7).
+  - In the pyqt6 venv (torch 2.15) per-frame heights differ by up to ~4 mm, because the batched LBFGS FSB fit is not converged per zone. LORO MAEs stay within ~0.1–0.6 mm of the report.
+  - Keep it in sync if the estimator wiring changes.
+- **`ViewerSettings.fit_mode`:**
+  - `"recording"` (report): one LBFGS over all frames. A zone's result depends on the other zones in the batch: single-frame vs whole-recording fits differ by a median of 0.9 mm, up to 17 mm.
+  - `"frame"` (live): each frame is fitted alone in a CPU process pool (`FramePool`, spawn). This is deterministic regardless of batching.
+  - LORO MAE in `"frame"` mode: paper static 2.0 / motion 1.3, glass static 3.1 / motion 1.2 mm (`"recording"`: 1.1 / 0.9 / 3.1 / 1.4). 0 % empty false positives in both.
+  - GPU single-frame fits are slow (~1.9 s, launch overhead); CPU takes ~130 ms.
 - `explain.py` and `xsection.py` are also Qt-free and unit-tested.
-- Qt code lives in `viewer/widgets/` and `viewer/app.py`.
+- Qt code lives in `viewer/widgets/`, `viewer/app.py` and `viewer/live_app.py` (`LiveWindow` subclasses `MainWindow`).
+- Widgets build their layout once and only update data on later `set_result` calls (needed for live redraws).
 - `io.load_recording_file(path)` loads any `.h5` without caching.
 - `FSBEstimator.zone_fits` carries extra diagnostic columns (`g`, `c`, `chi2`, `range_mm`, `ok_amp`, `ok_onset`, `ok_height`).
+
+**Live (`cupheight.live`, Qt-free):**
+- **Modules:**
+  - `protocol`: name-based decoding and validation, `GET_CONFIG` retry.
+  - `client`: receiver thread. CONFIG is cached per (session, config_id). Only `sequence` gaps count as loss; `stream_count` jumps are normal for this publisher.
+  - `frames`: ring buffer, `recording_from_frames`, recorder-format `.h5` writer/reader.
+  - `tray`: capture, validation, save, auto-load.
+  - `engine`: `LiveEngine`, `LiveSession`.
+  - `headless`.
+- **Parity:** `LiveEngine` output equals `run_pipeline(..., fit_mode="frame")` on the same frames for any batching (tested).
+- **Tray capture replaces `base_black_*`.** It is always required live; the latest capture with a matching config signature is auto-loaded.
+- **Tray validation** (tuned on the recordings):
+  - plane residual of std ranging over rows 1–4 > 6 mm → fail (empty ≤ 2.3; glass 17–25; paper 45–53);
+  - onset-fit RMS > 0.12 bins → fail;
+  - split-half occupied frames → fail (every motion window had some);
+  - isolated split-half surfaces → warn only.
+  - ≥ 32 frames gave no false failures on the empty recordings; 8–16 frames occasionally show isolated surfaces.
+- **Config changes:** a different config signature than the tray reference suspends estimation. A new CONFIG/session clears the history.
+- **Tests** use a fake publisher (`tests/zmq_fake_publisher.py`, test helper only).
+- **WSL:** `orangepi` must resolve inside WSL (Linux `/etc/hosts`), or pass an IP with `--host`.
 
 **Recommended estimator (material-agnostic, label-free):**
 - Use `cupheight.fsb.FSBEstimator` (call `fit_empty_stats` on the empty recordings).

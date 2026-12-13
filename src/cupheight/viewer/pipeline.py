@@ -16,7 +16,12 @@ validity checks, cluster membership) so the GUI can explain each frame.
 
 from __future__ import annotations
 
+import atexit
 import copy
+import multiprocessing
+import os
+import uuid
+from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
@@ -79,6 +84,9 @@ class ViewerSettings:
     temporal: TemporalConfig = field(default_factory=TemporalConfig)
     reference_paths: list[Path] = field(default_factory=default_reference_paths)
     calib_path: Path | None = None  # None: build from the references (as in the report's LORO)
+    # "recording": one joint FSB fit over all frames (as in the report); "frame": each frame fitted on its own
+    # (CPU, process pool) so results do not depend on batching -- used by the live viewer.
+    fit_mode: str = "recording"
 
     def copy(self) -> "ViewerSettings":
         return copy.deepcopy(self)
@@ -91,6 +99,8 @@ class ViewerSettings:
             for k, v in asdict(cur).items():
                 if k != "device" and v != getattr(ref, k):
                     out.append(f"{name}.{k}")
+        if self.fit_mode != "recording":
+            out.append(f"fit_mode={self.fit_mode}")
         return out
 
 
@@ -127,6 +137,14 @@ class References:
     @property
     def names(self) -> list[str]:
         return [r.name for r in self.recs]
+
+    @classmethod
+    def from_recordings(cls, recs: list[Recording], source: str, notes: list[str] | None = None,
+                        warnings: list[str] | None = None) -> "References":
+        """References built directly from in-memory empty-scene recordings (e.g. a live tray capture)."""
+        calib = build_sensor_calib(recs, noise_recs=recs)
+        return cls(calib=calib, recs=list(recs), excluded=[], calib_source=source, notes=list(notes or []),
+                   warnings=list(warnings or []))
 
 
 class ReferenceCache:
@@ -287,72 +305,205 @@ def _cluster_membership(zf: pd.DataFrame, cfg: FSBConfig, shape: tuple[int, int,
     return cluster, top, H
 
 
-def run_pipeline(rec: Recording, settings: ViewerSettings, cache: ReferenceCache | None = None,
-                 refs: References | None = None, progress=None) -> PipelineResult:
-    """Run the recommended Study 2 pipeline on ``rec`` and keep all intermediates."""
-    say = progress or (lambda msg: None)
-    settings = settings.copy()
-    settings.fsb.device = "cuda" if torch.cuda.is_available() else "cpu"
-    if refs is None:
-        say("Preparing empty-scene references and calibration…")
-        refs = resolve_references(rec, settings, cache)
-    cal = refs.calib
-    N, R, C, _ = rec.hist.shape
+def compute_device() -> str:
+    return "cuda" if torch.cuda.is_available() else "cpu"
 
-    say("Presence: chi² of every zone against the empty scene…")
-    pdet = PresenceDetector(cal, refs.recs, settings.presence)
-    pres = pdet.predict(rec)
-    chi2 = pdet.zone_chi2(rec.hist)
-    use = ~cal.far_mask if settings.presence.exclude_far else np.ones((R, C), bool)
-    changed = (chi2 > settings.presence.zone_chi2) & use[None]
 
-    say("FSB: two-pulse fits of zones with pre-tray energy…")
-    est = FSBEstimator(cal, settings.fsb)
-    est.fit_empty_stats(refs.recs)
-    d = est.predict(rec)
-    zf = est.last_zone_fits
-    E = est.pre_energy(rec.hist)
+# ------------------------------------------------------------------ per-frame FSB fits (process pool)
+# The library FSB fit (one LBFGS over the *sum* of all zone losses in a batch, with a shared line search)
+# makes a zone's result depend on the other zones in the batch. Fitting every frame on its own makes the
+# result a function of that frame only, so live (frame-by-frame) and offline replays agree exactly.
+# Single-frame fits are Python-bound (~130 ms on CPU; GPU is slower for such tiny batches), so they run
+# in parallel worker processes.
+_WORKER_EST: dict = {}
 
-    cluster, top, H_check = _cluster_membership(zf, settings.fsb, (N, R, C))
-    assert np.allclose(H_check, d["H_fit"].to_numpy(), equal_nan=True), "cluster bookkeeping out of sync"
 
-    hz_map = np.full((N, R, C), np.nan)
-    fate = np.where(cal.far_mask[None], FATE_FAR, FATE_QUIET).repeat(N, 0) if N else np.zeros((0, R, C), int)
-    fate = np.where(changed, FATE_CHANGED, fate)
-    if len(zf):
-        f, r, c = (zf[k].to_numpy().astype(int) for k in ("frame", "row", "col"))
-        ok = zf["valid"].to_numpy().astype(bool)
-        fate[f, r, c] = np.where(ok, FATE_SURFACE, FATE_REJECTED)
-        hz_map[f[ok], r[ok], c[ok]] = zf["H_z"].to_numpy()[ok]
-    fate[cluster] = FATE_CLUSTER
-    fate[top] = FATE_TOP
+def _fit_one_frame(token: str, calib: SensorCalib, fsb_cfg: FSBConfig, threshold: np.ndarray,
+                   hist: np.ndarray) -> pd.DataFrame:
+    """Worker: FSB zone fits of a single frame ``hist`` (1,R,C,B) on CPU."""
+    torch.set_num_threads(1)
+    est = _WORKER_EST.get(token)
+    if est is None:
+        _WORKER_EST.clear()
+        est = FSBEstimator(calib, fsb_cfg)
+        est.threshold = threshold
+        _WORKER_EST[token] = est
+    return est.zone_fits(hist)
 
-    d["fsb_found"] = d["present"].astype(bool)
-    d["occupied"] = pres["occupied"].to_numpy()
-    d["n_changed_zones"] = pres["n_changed_zones"].to_numpy()
-    d["chi2_median"] = pres["chi2_median"].to_numpy()
-    d["present"] = d["fsb_found"] & d["occupied"]
-    d["H_hat"] = np.where(d["present"], d["H_fit"], 0.0)
-    d["n_candidates"] = (E > est.threshold[None]).sum((1, 2))
-    tz = np.argwhere(top)
-    d["top_row"], d["top_col"] = -1, -1
-    d.loc[tz[:, 0], "top_row"], d.loc[tz[:, 0], "top_col"] = tz[:, 1], tz[:, 2]
 
-    say("Temporal outputs (upper quantile, settled) and B1 comparison…")
-    tc = settings.temporal
+def default_workers() -> int:
+    return int(max(1, min(8, (os.cpu_count() or 2) - 2)))
+
+
+class FramePool:
+    """Process pool for single-frame FSB fits (``workers=0``: fit in this process)."""
+
+    def __init__(self, workers: int | None = None):
+        self.workers = default_workers() if workers is None else int(workers)
+        self._ex = None
+
+    def _executor(self):
+        if self._ex is None and self.workers > 0:
+            ctx = multiprocessing.get_context("spawn")
+            self._ex = ProcessPoolExecutor(max_workers=self.workers, mp_context=ctx)
+        return self._ex
+
+    def warm_up(self) -> None:
+        ex = self._executor()
+        if ex is not None:
+            list(ex.map(abs, range(self.workers)))
+
+    def fit_frames(self, est: FSBEstimator, token: str, hist: np.ndarray) -> list[pd.DataFrame]:
+        """Zone fits of every frame of ``hist`` (N,R,C,B), each fitted on its own; frame column = 0."""
+        ex = self._executor()
+        args = (token, est.calib, est.cfg, est.threshold)
+        if ex is None:
+            return [_fit_one_frame(*args, hist[i:i + 1]) for i in range(len(hist))]
+        futs = [ex.submit(_fit_one_frame, *args, hist[i:i + 1]) for i in range(len(hist))]
+        return [f.result() for f in futs]
+
+    def shutdown(self) -> None:
+        if self._ex is not None:
+            self._ex.shutdown(wait=False, cancel_futures=True)
+            self._ex = None
+
+
+_SHARED_POOL: FramePool | None = None
+
+
+def shared_pool() -> FramePool:
+    global _SHARED_POOL
+    if _SHARED_POOL is None:
+        _SHARED_POOL = FramePool()
+        atexit.register(_SHARED_POOL.shutdown)
+    return _SHARED_POOL
+
+
+@dataclass
+class FrameBlock:
+    """Per-frame (causal) pipeline output for a run of frames numbered ``frame0 .. frame0 + n - 1``."""
+
+    chi2: np.ndarray  # (n,R,C)
+    changed: np.ndarray  # (n,R,C)
+    pre_energy: np.ndarray  # (n,R,C)
+    zone_fits: pd.DataFrame  # ``frame`` column uses the global numbering
+    hz_map: np.ndarray  # (n,R,C)
+    fate: np.ndarray  # (n,R,C)
+    frames: pd.DataFrame  # one row per frame, without the temporal columns
+
+
+class FrameProcessor:
+    """The per-frame part of the pipeline for one set of references and settings.
+
+    With ``settings.fit_mode == "frame"`` every quantity depends only on the frame itself and the
+    references, so frames can be processed one at a time (live) or all at once (file) with identical
+    results. With ``"recording"`` the FSB fits of all frames passed to :meth:`process` are solved jointly
+    (the report's behaviour).
+    """
+
+    def __init__(self, refs: References, settings: ViewerSettings, pool: FramePool | None = None):
+        if settings.fit_mode not in ("recording", "frame"):
+            raise ValueError(f"unknown fit_mode {settings.fit_mode!r}")
+        self.settings = settings.copy()
+        self.per_frame = self.settings.fit_mode == "frame"
+        self.settings.fsb.device = "cpu" if self.per_frame else compute_device()
+        self.pool = pool if pool is not None else (shared_pool() if self.per_frame else None)
+        self.token = uuid.uuid4().hex
+        self.refs = refs
+        cal = refs.calib
+        self.pdet = PresenceDetector(cal, refs.recs, self.settings.presence)
+        self.est = FSBEstimator(cal, self.settings.fsb)
+        self.est.fit_empty_stats(refs.recs)
+        self.base_dist = np.median(np.concatenate([b.distance[..., 0] for b in refs.recs]), 0)
+        self.use = ~cal.far_mask if self.settings.presence.exclude_far else np.ones(cal.far_mask.shape, bool)
+
+    def process(self, rec: Recording, frame0: int = 0) -> FrameBlock:
+        """Process all frames of ``rec``; frame numbers start at ``frame0``."""
+        cfg, cal, est = self.settings, self.refs.calib, self.est
+        N, R, C, _ = rec.hist.shape
+        chi2 = self.pdet.zone_chi2(rec.hist)
+        changed = (chi2 > cfg.presence.zone_chi2) & self.use[None]
+        n_changed = changed.sum((1, 2))
+        occupied = n_changed >= cfg.presence.min_zones
+
+        if self.per_frame:
+            parts = []
+            for i, z in enumerate(self.pool.fit_frames(est, self.token, rec.hist)):
+                if len(z):
+                    parts.append(z.assign(frame=i))
+            zf = pd.concat(parts, ignore_index=True) if parts else est.zone_fits(rec.hist[:0])
+        else:
+            zf = est.zone_fits(rec.hist)
+        agg = est.aggregate(zf, N)
+        E = est.pre_energy(rec.hist)
+        cluster, top, H_check = _cluster_membership(zf, cfg.fsb, (N, R, C))
+        assert np.allclose(H_check, agg["H_fit"].to_numpy(), equal_nan=True), "cluster bookkeeping out of sync"
+
+        hz_map = np.full((N, R, C), np.nan)
+        fate = np.broadcast_to(np.where(cal.far_mask, FATE_FAR, FATE_QUIET), (N, R, C)).copy()
+        fate[changed] = FATE_CHANGED
+        if len(zf):
+            f, r, c = (zf[k].to_numpy().astype(int) for k in ("frame", "row", "col"))
+            ok = zf["valid"].to_numpy().astype(bool)
+            fate[f, r, c] = np.where(ok, FATE_SURFACE, FATE_REJECTED)
+            hz_map[f[ok], r[ok], c[ok]] = zf["H_z"].to_numpy()[ok]
+        fate[cluster] = FATE_CLUSTER
+        fate[top] = FATE_TOP
+
+        d = pd.DataFrame({"recording": rec.name, "frame": np.arange(frame0, frame0 + N), "t": rec.t})
+        d = pd.concat([d, agg], axis=1)
+        d["fsb_found"] = d["H_fit"].notna()
+        d["occupied"] = occupied
+        d["n_changed_zones"] = n_changed
+        d["chi2_median"] = np.median(chi2[:, self.use], 1) if self.use.any() else np.nan
+        d["present"] = d["fsb_found"] & d["occupied"]
+        d["H_hat"] = np.where(d["present"], d["H_fit"], 0.0)
+        d["n_candidates"] = (E > est.threshold[None]).sum((1, 2))
+        d["top_row"], d["top_col"] = -1, -1
+        tz = np.argwhere(top)
+        d.loc[tz[:, 0], "top_row"], d.loc[tz[:, 0], "top_col"] = tz[:, 1], tz[:, 2]
+        b1 = b1_standard_ranging(rec, cal, self.base_dist)
+        d["H_b1"] = b1["H_fit"].to_numpy()
+        d["b1_present"] = b1["present"].to_numpy()
+        zf = zf.copy()
+        if len(zf):
+            zf["frame"] = zf["frame"].astype(int) + frame0
+        return FrameBlock(chi2=chi2, changed=changed, pre_energy=E, zone_fits=zf, hz_map=hz_map, fate=fate,
+                          frames=d)
+
+
+def temporal_span_s(tc: TemporalConfig) -> float:
+    """How far back the temporal outputs look (s)."""
+    return max(tc.uq_window_s, tc.settled_window_s)
+
+
+def apply_temporal(d: pd.DataFrame, tc: TemporalConfig) -> pd.DataFrame:
+    """Add the (causal, trailing-window) temporal outputs to per-frame rows ``d``."""
     d = upper_quantile_track(d, window_s=tc.uq_window_s, q=tc.uq_q, min_frac=tc.uq_min_frac)
     d = settled_estimate(d, window_s=tc.settled_window_s, max_spread_mm=tc.settled_spread_mm, pos_cols=None)
     d = d.sort_values("frame").reset_index(drop=True)
     d["uq_present"] = d["H_uq"].notna() & d["present"]
     d["H_out"] = np.where(d["uq_present"], d["H_uq"], np.nan)
-    base_dist = np.median(np.concatenate([b.distance[..., 0] for b in refs.recs]), 0)
-    b1 = b1_standard_ranging(rec, cal, base_dist)
-    d["H_b1"] = b1["H_fit"].to_numpy()
-    d["b1_present"] = b1["present"].to_numpy()
+    return d
 
-    res = PipelineResult(rec=rec, refs=refs, settings=settings, pre_mask=est.pre, threshold=est.threshold,
-                         tray_onset=est.tray_onset, cosz=est.cosz, bgp=est.bgp, chi2=chi2, changed=changed,
-                         pre_energy=E, zone_fits=zf, hz_map=hz_map, fate=fate, frames=d, summary={})
+
+def run_pipeline(rec: Recording, settings: ViewerSettings, cache: ReferenceCache | None = None,
+                 refs: References | None = None, progress=None, pool: FramePool | None = None) -> PipelineResult:
+    """Run the recommended Study 2 pipeline on ``rec`` and keep all intermediates."""
+    say = progress or (lambda msg: None)
+    if refs is None:
+        say("Preparing empty-scene references and calibration…")
+        refs = resolve_references(rec, settings, cache)
+    say("Presence χ², FSB two-pulse fits and B1 for every frame…")
+    proc = FrameProcessor(refs, settings, pool)
+    blk = proc.process(rec)
+    say("Temporal outputs (upper quantile, settled)…")
+    d = apply_temporal(blk.frames, proc.settings.temporal)
+    est = proc.est
+    res = PipelineResult(rec=rec, refs=refs, settings=proc.settings, pre_mask=est.pre, threshold=est.threshold,
+                         tray_onset=est.tray_onset, cosz=est.cosz, bgp=est.bgp, chi2=blk.chi2,
+                         changed=blk.changed, pre_energy=blk.pre_energy, zone_fits=blk.zone_fits,
+                         hz_map=blk.hz_map, fate=blk.fate, frames=d, summary={})
     res.summary = summarize(res)
     return res
 

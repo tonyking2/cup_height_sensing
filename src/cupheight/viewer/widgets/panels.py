@@ -231,7 +231,19 @@ class ParamsPanel(QtWidgets.QWidget):
                 self.widgets[key][fdef.name] = w
             lay.addWidget(box)
 
-        box = QtWidgets.QGroupBox("Empty-scene references and calibration")
+        box = QtWidgets.QGroupBox("FSB fit batching")
+        f = QtWidgets.QFormLayout(box)
+        self.fit_mode = QtWidgets.QComboBox()
+        self.fit_mode.addItem("whole recording (as in the report)", "recording")
+        self.fit_mode.addItem("each frame separately (as in the live viewer)", "frame")
+        self.fit_mode.setCurrentIndex(max(self.fit_mode.findData(settings.fit_mode), 0))
+        self.fit_mode.setToolTip("The library fit solves all zones of a batch jointly, so results depend slightly "
+                                 "on batching. Live processing fits every frame on its own; choose that here to "
+                                 "replay a live session exactly.")
+        f.addRow("fit_mode", self.fit_mode)
+        lay.addWidget(box)
+
+        box = self.refs_box = QtWidgets.QGroupBox("Empty-scene references and calibration")
         v = QtWidgets.QVBoxLayout(box)
         self.refs_label = QtWidgets.QLabel()
         self.refs_label.setWordWrap(True)
@@ -301,7 +313,8 @@ class ParamsPanel(QtWidgets.QWidget):
         vals = {k: {n: self._read(w) for n, w in ws.items()} for k, ws in self.widgets.items()}
         return ViewerSettings(fsb=FSBConfig(**vals["fsb"]), presence=PresenceConfig(**vals["presence"]),
                               temporal=TemporalConfig(**vals["temporal"]),
-                              reference_paths=list(self.reference_paths), calib_path=self.calib_path)
+                              reference_paths=list(self.reference_paths), calib_path=self.calib_path,
+                              fit_mode=self.fit_mode.currentData())
 
     def set_settings(self, s: ViewerSettings) -> None:
         for key, cfg in (("fsb", s.fsb), ("presence", s.presence), ("temporal", s.temporal)):
@@ -309,6 +322,7 @@ class ParamsPanel(QtWidgets.QWidget):
                 self._write(w, getattr(cfg, n))
         self.reference_paths = list(s.reference_paths)
         self.calib_path = s.calib_path
+        self.fit_mode.setCurrentIndex(max(self.fit_mode.findData(s.fit_mode), 0))
         self.calib_combo.setCurrentIndex(0 if s.calib_path is None else 1)
         self._update_refs_label()
 

@@ -22,10 +22,11 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest"]
-viewer = ["PyQt6", "pyqtgraph>=0.13"]
+viewer = ["PyQt6", "pyqtgraph>=0.13", "pyzmq"]
 
 [project.scripts]
 cupheight-viewer = "cupheight.viewer.app:main"
+cupheight-live = "cupheight.viewer.live_app:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

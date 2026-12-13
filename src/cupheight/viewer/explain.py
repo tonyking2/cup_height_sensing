@@ -259,3 +259,61 @@ def fate_legend_html(colors: dict[int, tuple]) -> str:
         r, g, b = colors[code][:3]
         parts.append(f"<span style='background-color:rgb({r},{g},{b});'>&nbsp;&nbsp;&nbsp;</span>&nbsp;{name}")
     return "&nbsp;&nbsp; ".join(parts)
+
+
+def live_info_html(host: str, endpoints: tuple[str, str], state: str, stats, config_meta: dict | None,
+                   refs, ref_info: dict, study_diffs: list[str], ref_diffs: list[str], settings,
+                   suspended: str | None) -> str:
+    """Connection, live CONFIG, tray reference and calibration of the live viewer."""
+    html = ["<h3>Connection</h3>", _table([
+        ("Host", escape(host)), ("PUB / REP", escape(" · ".join(endpoints))), ("State", escape(state)),
+        ("Frames received", str(stats.frames)), ("Rate", f"{stats.rate_hz:.1f} Hz"),
+        ("Sequence gaps", f"{stats.gap_events} ({stats.frames_missing} frames lost)"),
+        ("Publisher restarts", str(stats.restarts)), ("Protocol errors", str(stats.protocol_errors)),
+        ("Local queue overflows", str(stats.queue_overflows)),
+        ("stream_count jumps", f"{stats.stream_jumps} <small>(normal for this publisher)</small>")])]
+    if suspended:
+        html.append(f"<p style='color:{BAD}'><b>Estimation suspended:</b> {escape(suspended)}</p>")
+    if config_meta:
+        root = [(k, escape(str(config_meta.get(k)))) for k in ("config_id", "session_start_realtime_ns",
+                                                                 "uld_revision", "publisher", "i2c_device")]
+        html += ["<h3>Live CONFIG</h3>", _table(root)]
+        for sec in ("device", "ranging", "cnh"):
+            items = [(escape(str(k)), escape(str(v))) for k, v in config_meta.get(sec, {}).items()
+                     if not isinstance(v, (dict, list))]
+            html += [f"<h4>{sec}</h4>", _table(items)]
+    if study_diffs:
+        html.append(f"<p style='color:{BAD}'><b>⚠ Differs from the study recordings</b> (the reported accuracy "
+                    "applies only to the study configuration):<br>" + "<br>".join(escape(d) for d in study_diffs)
+                    + "</p>")
+    elif config_meta:
+        html.append(f"<p style='color:{OK}'>Sensor configuration matches the study recordings.</p>")
+    html.append("<h3>Tray reference</h3>")
+    if refs is None:
+        html.append(f"<p style='color:{BAD}'>None — capture the tray (Tray tab) to start estimating.</p>")
+    else:
+        rep = ref_info.get("report") or {}
+        rows = [("Source", escape(refs.calib_source)), ("File", escape(str(ref_info.get("path", "—")))),
+                ("Frames", str(refs.recs[0].n_frames))]
+        if rep:
+            rows.append(("Validation", "passed" if rep.get("passed") else
+                         ("<span style='color:%s'>FAILED (accepted anyway)</span>" % BAD)))
+        html.append(_table(rows))
+        for d in ref_diffs:
+            html.append(f"<p style='color:{BAD}'><b>⚠ Live CONFIG differs from the tray reference:</b> "
+                        f"{escape(d)}</p>")
+        cal = refs.calib
+        html += ["<h4>Calibration (from the tray capture)</h4>", _table([
+            ("Tray depth D", f"{cal.tray_depth_mm:.1f} mm"), ("Bin width", f"{cal.mm_per_bin:.3f} mm"),
+            ("k0", f"{cal.k0:.3f} bins"), ("IRF box width", f"{cal.irf.width:.2f} bins"),
+            ("Noise model var", f"{cal.noise.a:.3f}·m + {cal.noise.b:.2e}·m² + {cal.noise.c:.3f}"),
+            ("Onset fit RMS", f"{cal.diagnostics.get('onset_rms_resid_radial_bins', float('nan')):.3f} bins"),
+            ("Far zones", str(int(cal.far_mask.sum())))])]
+    diff = [d for d in settings.differs_from_report() if d != "fit_mode=frame"]
+    html.append("<p><small>FSB fits: each frame on its own (live). On the study recordings this reads "
+                "0.5–1 mm differently on paper than the report's whole-recording fits; glass is unchanged.</small></p>")
+    if diff:
+        html.append(f"<p style='color:{BAD}'><b>⚠ Settings differ from the report:</b> {', '.join(diff)}</p>")
+    html.append("<p><small>Zone indices are native ST [row, col]; physical orientation is not established."
+                "</small></p>")
+    return "".join(html)

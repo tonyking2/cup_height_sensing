@@ -51,9 +51,10 @@ class ZoneMapsView(QtWidgets.QWidget):
 
     def set_result(self, res: PipelineResult) -> None:
         self.res = res
-        self.glw.clear()
         _, R, Cn, _ = res.rec.hist.shape
-        self.maps = [ZoneMap(self.glw.addPlot(row=i // 4, col=i % 4), R, Cn) for i in range(8)]
+        if not self.maps or (self.maps[0].R, self.maps[0].C) != (R, Cn):
+            self.glw.clear()
+            self.maps = [ZoneMap(self.glw.addPlot(row=i // 4, col=i % 4), R, Cn) for i in range(8)]
         self.in_cluster = (res.fate >= FATE_CLUSTER).mean(0) * 100 if res.n_frames else np.zeros((R, Cn))
         self.refresh()
 

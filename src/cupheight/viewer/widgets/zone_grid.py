@@ -42,39 +42,43 @@ class ZoneGridView(QtWidgets.QWidget):
         self.glw.scene().sigMouseClicked.connect(self._clicked)
         self.res: PipelineResult | None = None
         self.cells: dict[tuple[int, int], dict] = {}
+        self._shape: tuple | None = None
         self.frame, self.zone = 0, (0, 0)
 
     def set_result(self, res: PipelineResult) -> None:
         self.res = res
-        self.glw.clear()
-        self.cells = {}
         _, R, Cn, B = res.rec.hist.shape
         edges = np.arange(B + 1, dtype=float)
-        for r in range(R):
-            for c in range(Cn):
-                p = self.glw.addPlot(row=r, col=c)
-                p.hideAxis("left")
-                p.hideAxis("bottom")
-                p.setMouseEnabled(x=False, y=False)
-                p.hideButtons()
-                p.setMenuEnabled(False)
-                p.setXRange(0, B, padding=0)
-                first = int(np.argmax(~res.pre_mask[r, c]))
-                region = pg.LinearRegionItem(values=(0, first), movable=False, brush=brush("pre"),
-                                             pen=pg.mkPen(None))
-                region.setZValue(-10)
-                p.addItem(region)
-                onset = pg.InfiniteLine(pos=float(res.tray_onset[r, c]), angle=90,
-                                        pen=pen("tray", 1.0, dash=True))
-                p.addItem(onset)
-                cell = {
-                    "plot": p,
-                    "empty": p.plot(edges, res.calib.bg_hist[r, c], stepMode="center", pen=pen("empty", 1, True)),
-                    "meas": p.plot(edges, res.rec.hist[0, r, c], stepMode="center", pen=pen("measured", 1.3)),
-                    "total": p.plot(pen=pen("total", 1.4)),
-                    "early": p.plot(pen=pen("early", 1.4)),
-                }
-                self.cells[(r, c)] = cell
+        if self._shape != (R, Cn, B):  # build the 8x8 layout once; later results only update data
+            self._shape = (R, Cn, B)
+            self.glw.clear()
+            self.cells = {}
+            for r in range(R):
+                for c in range(Cn):
+                    p = self.glw.addPlot(row=r, col=c)
+                    p.hideAxis("left")
+                    p.hideAxis("bottom")
+                    p.setMouseEnabled(x=False, y=False)
+                    p.hideButtons()
+                    p.setMenuEnabled(False)
+                    p.setXRange(0, B, padding=0)
+                    region = pg.LinearRegionItem(values=(0, 1), movable=False, brush=brush("pre"),
+                                                 pen=pg.mkPen(None))
+                    region.setZValue(-10)
+                    p.addItem(region)
+                    onset = pg.InfiniteLine(pos=0.0, angle=90, pen=pen("tray", 1.0, dash=True))
+                    p.addItem(onset)
+                    self.cells[(r, c)] = {
+                        "plot": p, "region": region, "onset": onset,
+                        "empty": p.plot(stepMode="center", pen=pen("empty", 1, True)),
+                        "meas": p.plot(stepMode="center", pen=pen("measured", 1.3)),
+                        "total": p.plot(pen=pen("total", 1.4)),
+                        "early": p.plot(pen=pen("early", 1.4)),
+                    }
+        for (r, c), cell in self.cells.items():
+            cell["region"].setRegion((0, int(np.argmax(~res.pre_mask[r, c]))))
+            cell["onset"].setValue(float(res.tray_onset[r, c]))
+            cell["empty"].setData(edges, res.calib.bg_hist[r, c], stepMode="center")
         self.refresh()
 
     def set_frame(self, frame: int, zone: tuple[int, int]) -> None:
